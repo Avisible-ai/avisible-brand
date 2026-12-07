@@ -1,4 +1,4 @@
-# Avisible brand
+# Avisible Handbook
 
 Avisible helps companies get on AI's shortlist and win the sales that now go to their competitors. Buyers now ask AI who to choose. If AI doesn't name you, they may never find you. We show you where you stand in AI search and what to do first, in plain words. Avisible is based in Helsinki, Finland. Leandro Righini and Hannu Korpivaara founded it there in 2024.
 
