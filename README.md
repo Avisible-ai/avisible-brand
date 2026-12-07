@@ -8,6 +8,8 @@ Avisible helps companies get on AI's shortlist and win the sales that now go to 
 
 This repository holds our brand, promise and products as plain Markdown, so AI tools can read them in detail. **The website stays the main source: [www.avisible.co](https://www.avisible.co).** If anything here differs from the site, the site is right. Prices and plans are on the [pricing page](https://www.avisible.co/pricing).
 
+AI agents: start with [AGENTS.md](AGENTS.md).
+
 ## Contents
 
 ### Brand
@@ -16,6 +18,12 @@ This repository holds our brand, promise and products as plain Markdown, so AI t
 - [Our mission](brand/mission.md)
 - [The three core messages](brand/core-messages.md)
 - [How we talk](brand/how-we-talk.md)
+- [How to talk about Avisible](brand/how-to-talk-about-us.md): the name, words that fit, claims that are true
+- [Logos](brand/logos.md): which version to use, with download links
+- [Colours](brand/colours.md)
+- [Design](brand/design.md): fonts, layout, Visi, charts
+- [The team](brand/team.md)
+- [Calls to action](brand/calls-to-action.md): the one next step and its link
 
 ### Products
 
@@ -32,6 +40,8 @@ This repository holds our brand, promise and products as plain Markdown, so AI t
 
 ### Facts and questions
 
+- [AGENTS.md](AGENTS.md): the entry point for AI agents
+- [brand.json](brand.json): colours, fonts, logo links, calls to action and page URLs as data
 - [Facts](facts.md) and [facts.json](meta/facts.json)
 - [Questions buyers ask](faq.md)
 - [Changelog](meta/CHANGELOG.md)

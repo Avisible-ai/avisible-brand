@@ -6,6 +6,8 @@ Tähän arkistoon olemme koonneet brändimme, lupauksemme ja tuotteemme tavallis
 
 Englanninkielinen versio on arkiston juuressa: [README.md](../README.md).
 
+Tekoälyagentit: aloita tiedostosta [AGENTS.md](AGENTS.md).
+
 ## Sisältö
 
 ### Brändi
@@ -14,6 +16,12 @@ Englanninkielinen versio on arkiston juuressa: [README.md](../README.md).
 - [Missiomme](brand/mission.md)
 - [Kolme ydinviestiä](brand/core-messages.md)
 - [Miten puhumme](brand/how-we-talk.md)
+- [Miten puhumme Avisiblesta](brand/how-to-talk-about-us.md): nimi, sopivat sanat, väitteet jotka pitävät paikkansa
+- [Logot](brand/logos.md): mitä versiota käytetään, lataus-linkkeineen
+- [Värit](brand/colours.md)
+- [Ulkoasu](brand/design.md): fontit, taitto, Visi, kaaviot
+- [Tiimi](brand/team.md)
+- [Toimintakehotukset](brand/calls-to-action.md): yksi seuraava askel ja sen linkki
 
 ### Tuotteet
 
@@ -30,6 +38,8 @@ Englanninkielinen versio on arkiston juuressa: [README.md](../README.md).
 
 ### Faktat ja kysymykset
 
+- [AGENTS.md](AGENTS.md): lähtökohta tekoälyagenteille
+- [brand.json](../brand.json): värit, fontit, logolinkit, toimintakehotukset ja sivujen osoitteet datana
 - [Faktat](facts.md) ja [facts.json](../meta/facts.json)
 - [Kysymyksiä, joita ostajat kysyvät](faq.md)
 - [Muutosloki](../meta/CHANGELOG.md) (englanniksi)
