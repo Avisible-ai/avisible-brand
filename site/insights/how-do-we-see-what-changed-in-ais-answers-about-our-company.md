@@ -61,3 +61,9 @@ Want to see your own weeks side by side? [Try Avisible free for 7 days](https://
 
 - [Why is AI recommending our competitors?](https://www.avisible.co/insights/why-is-ai-recommending-our-competitors)
 - [How to measure your brand’s AI visibility](https://www.avisible.co/insights/how-to-measure-ai-visibility)
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/how-do-we-see-what-changed-in-ais-answers-about-our-company). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

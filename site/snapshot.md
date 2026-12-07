@@ -295,3 +295,9 @@ The Snapshot flags it and quotes the wording. You see what AI claims, which sour
 Every week you wait, AI keeps recommending someone else.
 
 Buy now – €499
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/snapshot). Get your Snapshot there.
+<!-- FOOTER:END -->

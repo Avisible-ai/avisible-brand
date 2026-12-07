@@ -51,3 +51,9 @@ The Wiz acquisition raises three questions that every CMO and head of digital sh
 When the largest single corporate acquisition in history is a company that sits at the intersection of AI, cloud infrastructure, and trust — that's not just a finance story. It's a signal about where the internet is going. AI is the new infrastructure of discovery. The brands that understand this now — and invest accordingly — will be the ones that AI models reach for, trust, and recommend when it matters most. Google just spent $32 billion on that thesis. You don't have to spend anywhere close to that. But you do have to act on it. --- *Avisible helps enterprise and mid-market brands build AI visibility that compounds. If you want to understand where your brand stands in AI-mediated discovery — and what to do about it — [let's talk](/contact).*
 
 Whichever way the platforms consolidate, the measurement problem stays the same: knowing what AI currently says about you. [Here is how to measure it](https://www.avisible.co/insights/how-to-measure-ai-visibility).
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/what-googles-32b-acquisition-tells-us-about-the-future-of-ai-search). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

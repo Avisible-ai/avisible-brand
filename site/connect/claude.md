@@ -63,3 +63,9 @@ Write to [hello@avisible.co](mailto:hello@avisible.co) and we'll help you connec
 Connecting Avisible to Claude is covered by section 9.8 of our [Subscription Terms](https://www.avisible.co/subscription-terms).
 
 Read how we handle your data in our [privacy policy](https://www.avisible.co/privacy-policy).
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/connect/claude). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

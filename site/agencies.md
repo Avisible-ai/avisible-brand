@@ -246,3 +246,9 @@ An Avisible Tracker is a study of what AI recommends in a category, for a market
 [Ask for an agency account](https://www.avisible.co/waiting-list?plan=agency)
 
 We'll set up your agency account with you. Unlimited team logins.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/agencies). Agencies sign up here: [Ask for an agency account](https://www.avisible.co/waiting-list?plan=agency).
+<!-- FOOTER:END -->

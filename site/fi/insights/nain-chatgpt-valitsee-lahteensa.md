@@ -89,3 +89,9 @@ Aikajänne kannattaa asettaa realistisesti. Indeksointiin liittyvät korjaukset 
 ChatGPT:n hakunäkyvyys syntyy kolmesta asiasta: sivusi on hakemistossa, robotit pääsevät sinne, ja sivulla on kysymykseen konkreettinen vastaus. Järjestys on tuo, koska kaksi ensimmäistä ovat edellytyksiä kolmannelle.
 
 Mikään näistä ei ole temppu. Ne ovat perustyötä, joka on monella tekemättä nimenomaan siltä osin, mikä koskee muita kuin Googlea.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/nain-chatgpt-valitsee-lahteensa). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

@@ -279,3 +279,9 @@ Snapshot nostaa sen esiin ja lainaa sanamuodon. Näette mitä tekoäly väittä�
 Joka viikko kun odotatte, tekoäly suosittelee jotakuta muuta.
 
 Osta nyt – €499
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/snapshot). Tilaa Snapshot sieltä.
+<!-- FOOTER:END -->

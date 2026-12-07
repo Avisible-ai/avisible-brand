@@ -133,3 +133,9 @@ Every Nordic brand that invests in strategic English-language AI visibility crea
 For Avisible's clients, the AI Visibility Audit now includes a **language coverage analysis** as standard: mapping which queries return local-language vs. English-language sources, identifying where the language gap is costing visibility, and prioritizing the English-language content investments that will have the highest impact on Share of Answer.
 
 Language is one variable among several, and it is worth knowing which one is costing you most before acting. [Measuring AI visibility properly](https://www.avisible.co/insights/how-to-measure-ai-visibility) covers testing across languages, and [the questions worth testing](https://www.avisible.co/insights/200-questions-to-test-in-chatgpt) covers what to ask.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/chatgpt-has-an-english-bias-nordic-brands-are-paying-the-price). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

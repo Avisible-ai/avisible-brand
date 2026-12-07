@@ -131,3 +131,9 @@ The window for proactive GEO 2.0 positioning is open. The question is who's goin
 *Avisible specializes in full-spectrum AI visibility strategy — from content and entity optimization to data infrastructure audits and AI platform partnership readiness. If your organization is ready to build a GEO 2.0 roadmap, let's start the conversation.*
 
 If you are still establishing what GEO covers before evolving a strategy around it, start with [what GEO is and how it differs from SEO](https://www.avisible.co/insights/what-is-geo).
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/ai-search-is-now-ai-action-its-time-to-evolve-your-geo-strategy). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

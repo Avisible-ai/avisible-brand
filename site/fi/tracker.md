@@ -104,3 +104,9 @@ Ei. Voit seurata mitä tahansa kategoriaa, josta haluat tietää enemmän.
 Kerro meille lyhyessä puhelussa, niin suunnittelemme Trackerisi yhdessä.
 
 Varaa puhelu
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/tracker). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

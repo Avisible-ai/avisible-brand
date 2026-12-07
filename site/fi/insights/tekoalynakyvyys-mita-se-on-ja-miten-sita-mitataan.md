@@ -85,3 +85,9 @@ Käytännössä toimiva rytmi on lähtötilanteen mittaus, korjaukset, ja uusint
 Aloita yhdestä kysymyksestä, joka on liiketoiminnallesi tärkein, ja kysy se itse ChatGPT:ltä ja Geminiltä muutaman kerran. Katso, kuka mainitaan ja mihin lähteisiin vastaus nojaa. Se ei ole mittaus, mutta se riittää kertomaan, onko sinulla ongelma.
 
 Jos vastaus on kyllä, seuraava askel on selvittää laajuus: kuinka monessa kysymyksessä, minkä kilpailijoiden hyväksi ja mistä syystä. Vasta se kertoo, onko kyse sisällöstä, todisteista vai teknisestä esteestä — ja siitä riippuu, mitä kannattaa tehdä.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/tekoalynakyvyys-mita-se-on-ja-miten-sita-mitataan). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

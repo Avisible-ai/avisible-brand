@@ -44,3 +44,7 @@ The hand-written files are never written by the sync: the root `README.md` outsi
 Run it by hand: `scripts/sync.sh && python3 scripts/check.py`. Set `SITE_DIR` and `APP_DIR` to local checkouts to skip the downloads, and `SKIP_BUILD=1` if the website checkout is already built.
 
 On GitHub, `.github/workflows/sync.yml` does this when the website's main branch changes (a `website-main-changed` event), every morning, and on request; it opens a pull request and merges it when the check has passed. It needs the secret `SOURCE_READ_TOKEN` (read-only access to the two source repositories). Finnish guides appear in `fi/guides/` only when the app's guide file carries a complete `fi` block.
+
+## The day this repo goes public (Leandro's decision)
+
+No link from the website to this repo while it is private: visitors would get a GitHub error page. When it goes public, add exactly two links to it: one on the press page (/press and /fi/press) and one line in public/llms.txt. Not in the main menu.

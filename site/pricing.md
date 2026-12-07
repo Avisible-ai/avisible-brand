@@ -113,3 +113,9 @@ See agency plans
 ## Know where you stand,  and what to do first.
 
 [Start free trial](https://app.avisible.co/signup) [Or book a call](https://calendly.com/leandro-avisible/30min)
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/pricing). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

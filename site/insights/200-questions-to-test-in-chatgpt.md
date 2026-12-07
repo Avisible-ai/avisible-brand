@@ -94,3 +94,9 @@ Notice that the brand name appears in only one of the three groups. That imbalan
 The best source is not a keyword tool. It is your own sales calls, support tickets and lost-deal notes — the questions buyers actually asked, in their words. Add your competitors' comparison pages, the questions your category's forums keep repeating, and the ones your own site fails to answer.
 
 At Avisible this becomes the Question Matrix: a structured set covering all four stages, agreed before anything is measured, so the result is a picture of your market rather than a picture of whichever prompts someone thought of on the day. If you want one built and run for you, that is what the [Visibility Snapshot](https://www.avisible.co/) does.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/200-questions-to-test-in-chatgpt). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

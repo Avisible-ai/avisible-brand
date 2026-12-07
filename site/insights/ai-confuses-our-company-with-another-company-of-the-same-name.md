@@ -93,3 +93,9 @@ The findings are based on Avisible audits, Snapshots and tracking between Octobe
 Read also: [Who can help fix wrong information AI gives about our company?](https://www.avisible.co/insights/who-can-help-fix-wrong-information-ai-gives-about-our-company), [How do we get our company mentioned on the websites AI cites?](https://www.avisible.co/insights/how-do-we-get-our-company-mentioned-on-the-websites-ai-cites) and [What's a good tool for tracking our company's AI visibility?](https://www.avisible.co/insights/whats-a-good-tool-for-tracking-our-companys-ai-visibility)
 
 Avisible measures how ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend brands, from retail and hospitality to B2B services, including in the Nordic languages. The Visibility Snapshot uses 900 AI queries to show where AI finds your company, what it says about you and which sources it reads. Delivered in three working days, €499.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/ai-confuses-our-company-with-another-company-of-the-same-name). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

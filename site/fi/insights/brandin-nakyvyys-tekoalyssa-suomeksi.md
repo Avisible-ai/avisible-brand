@@ -97,3 +97,9 @@ Käytännössä tämä tarkoittaa, että kielivalikoima kannattaa rajata liiketo
 Brändinäkyvyys tekoälyssä ei ole yksi luku vaan yksi luku kieltä kohti. Suomalaiselle yritykselle, jonka ostajat kysyvät suomeksi, englanninkielinen mittaus kertoo kilpailutilanteesta, jota se ei kohtaa.
 
 Mittaa se kieli, jolla sinulta ostetaan.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/brandin-nakyvyys-tekoalyssa-suomeksi). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

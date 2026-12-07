@@ -87,3 +87,9 @@ The findings are based on Avisible audits, Snapshots and tracking between Octobe
 Read also: [Why does ChatGPT recommend your competitors?](https://www.avisible.co/insights/why-does-chatgpt-recommend-your-competitors), [How do we get our company mentioned on the websites AI cites?](https://www.avisible.co/insights/how-do-we-get-our-company-mentioned-on-the-websites-ai-cites) and [How do we audit our company's AI visibility in several languages?](https://www.avisible.co/insights/how-do-we-audit-our-companys-ai-visibility-in-several-languages)
 
 Avisible measures how ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend brands, from retail and hospitality to B2B services, including in the Nordic languages. The Visibility Snapshot uses 900 AI queries to show where AI finds your company, what it says about you and which sources it reads. Delivered in three working days, €499.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/which-agencies-help-b2b-companies-get-recommended-by-ai). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

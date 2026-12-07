@@ -193,3 +193,9 @@ Snapshotissa täytät maksun jälkeen lyhyen lomakkeen yrityksestäsi. Platformi
 Avisible mittaa, miten tekoälyavustajat kuvaavat ja suosittelevat yrityksiä vähittäiskaupasta ja matkailusta B2B-palveluihin.
 
 Varaa puhelu
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/ai-nakyvyyspalvelut). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

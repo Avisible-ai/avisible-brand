@@ -126,3 +126,9 @@ Our previous article introduced this pattern with a single case: [The Discoverab
 Avisible measures how ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend brands – from retail and hospitality to B2B services, including in the Nordic languages.
 
 The [Visibility Snapshot](https://www.avisible.co/) uses 900 AI queries to show where AI finds your company, who it recommends instead, and which of the three causes is yours. Delivered in three working days, €499.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/why-doesnt-ai-search-find-our-company). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->
