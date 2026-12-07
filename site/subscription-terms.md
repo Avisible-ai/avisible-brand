@@ -8,7 +8,7 @@ source: Plain-Markdown copy of the page at the canonical address. The page is th
 
 # Terms of Service — Avisible Subscription
 
-Effective date: 4 December 2026 · Version: 1.6
+Effective date: 7 December 2026 · Version: 1.7
 
 Buying a one-off Visibility Snapshot? [See the Snapshot terms.](https://www.avisible.co/terms)
 
@@ -89,7 +89,7 @@ These Terms apply to the Avisible subscription service (the "Service"). By creat
 
 5.1 Prices are in euro and exclude VAT ("+ VAT"). The price of your plan and add-ons is shown when you order.
 
-5.2 You pay by payment card. Payment is processed by Stripe; Avisible does not receive or store your card details.
+5.2 You pay by payment card. Payment is processed by Stripe; Avisible does not receive or store your card details. If we agree in writing, we may invoice you instead. Invoices are payable within 14 days.
 
 5.3 **Billing in advance.** The subscription is billed monthly, in advance, on the same day of each month. The first billing day is the day the paid subscription starts (after the free trial, if you have one). The subscription renews automatically each month until you cancel.
 
@@ -169,7 +169,7 @@ These Terms apply to the Avisible subscription service (the "Service"). By creat
 
 9.9 **Tracker results.** This section applies if you buy a Tracker. "Tracker Results" are the rankings, figures, charts and reports that we make for your Tracker. You may publish them under your own name. You may also use them in paid reports, services and talks of your own. These rights continue after the agreement ends. These rights do not cover the full answers of the AI assistants. You may not sell the data behind the Tracker Results as a dataset. You may not use the Tracker Results to build software that competes with the Service. You are responsible for what you publish and sell.
 
-9.10 **Your own logo.** This section applies if your agency account includes the own-logo option. You may then show the Service and the Reports to your clients with your own name, logo and colour, and include them in the services you sell to those clients. The text "Powered by Avisible" stays visible. You must have the right to use the logo you add. You may not pass the rights in this section on to other agencies.
+9.10 **Your own logo.** The own-logo option is a paid add-on for agency accounts. You order it from us, and its price is shown when you order (section 5.1). This section applies if your agency account includes the own-logo option. You may then show the Service and the Reports to your clients with your own name, logo and colour, and include them in the services you sell to those clients. The text "Powered by Avisible" stays visible. A Report shared by link from the Service may show the Avisible logo. You must have the right to use the logo you add. You may not pass the rights in this section on to other agencies. You are responsible for what you tell your clients about the Service and for your agreements with them. These Terms give your clients no rights against us. If the option ends, for example because you cancel it or your subscription ends, the Service shows the Avisible logo again from the end of the period you have paid. Reports you downloaded while the option was on may keep your logo.
 
 ## 10. Nature of the Results — Important Disclaimers
 

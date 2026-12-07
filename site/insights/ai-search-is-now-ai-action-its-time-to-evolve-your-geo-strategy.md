@@ -20,7 +20,7 @@ CMO strategy
 
 # AI Search Is Now AI Action
 
-Avisible Team March 17, 2026 7 min read
+Avisible Team March 16, 2026 7 min read
 
 ## AI Search Is Now AI Action: It's Time to Evolve Your GEO Strategy
 

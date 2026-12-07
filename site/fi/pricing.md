@@ -106,6 +106,8 @@ Maksat kortilla Stripen kautta. Jos yrityksesi on suomalainen tai EU-alueen yrit
 
 Toimistoille: kaikki asiakasbrändit joka päivä seurannassa, yhdellä toimistotilillä.
 
+Lisäpalvelu toimistoille: oma logosi sovellukseen ja raportteihin, 200 € kuukaudessa toimistopaketin lisäksi.
+
 Katso toimistopaketit
 
 ## Tiedä, missä olet,  ja mitä tehdä ensin.

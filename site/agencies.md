@@ -170,6 +170,31 @@ Snapshot for a client brand: €349, normally €499.
 
 Prices exclude VAT.
 
+Add-on
+
+## Your logo in the app and on your reports
+
+Your clients see your brand each time they use the app.
+
+### Why it matters
+
+Your clients already trust you with their marketing. Now their AI search reports come from you too. Sell AI visibility as part of your own service.
+
+### How to start
+
+Tell us you’d like it. We switch it on for your account, and you add your logo and colour in Settings. Your clients see it the next time they sign in.
+
+- **Your logo in the app.** Your clients see your logo when they sign in. A small “Powered by Avisible” line sits at the bottom.
+- **Your look.** Pick a clean black-and-white look, or add your own brand colour.
+- **Your logo on the reports.** The weekly e-mail and the reports your clients download carry your logo.
+- **Every client brand at once.** Add your logo once, and every client brand in your account shows it.
+
+€200 a month on top of your agency plan.
+
+Ask about the add-on
+
+Prices exclude VAT.
+
 ## Questions from agencies
 
 ### Who is Avisible's agency plan for?
@@ -198,7 +223,7 @@ Every client brand you add to Avisible gets a first full report the same day. It
 
 ### Can we give an Avisible report to our client?
 
-Yes. A Visibility Snapshot you order for a client brand may be given to the client it was made for, as part of your work for that client (see the [Terms](https://www.avisible.co/terms)). From the daily tracking, you can download any client brand's full report as a PDF and use the results in your work for that client, not as a product of its own (see the [subscription terms](https://www.avisible.co/subscription-terms)). Both reports keep the Avisible name.
+Yes. A Visibility Snapshot you order for a client brand may be given to the client it was made for, as part of your work for that client (see the [Terms](https://www.avisible.co/terms)). From the daily tracking, you can download any client brand's full report as a PDF and use the results in your work for that client, not as a product of its own (see the [subscription terms](https://www.avisible.co/subscription-terms)). Both reports carry the Avisible name. With the logo add-on, the reports downloaded from the app carry your logo.
 
 ### How does an agency start with Avisible?
 

@@ -125,6 +125,10 @@ On a plan, Avisible updates this picture every day. You also get a weekly report
 
 ## Try Avisible. You'll be in good company.
 
+> Travellers now ask ChatGPT and similar tools where to stay before they ever open a booking site. We had no idea how Bayview showed up in those answers until we worked with Avisible. Leandro and his team gave us a clear picture of where we stood, where competitors were being recommended ahead of us, and what to fix. For an independent hotel competing with the big brands, this is a channel we can no longer ignore. Avisible made it practical.
+
+**Ryan Goodman** Director, Bayview Hotel, Plettenberg Bay
+
 Snapshot client
 
 > The first company in this space I've seen bring real rigour. Where competitors failed basic tests, Avisible used multiple vectors to show exactly where Gatehouse stood and what to fix. Highly recommended.
