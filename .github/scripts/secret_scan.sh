@@ -6,7 +6,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 VERSION="v8.30.1"
-PATHS=(README.md facts.md faq.md meta brand products method fi guides site .github)
+PATHS=(README.md AGENTS.md brand.json facts.md faq.md meta brand products method fi guides site .github)
 run() {
   if command -v gitleaks >/dev/null 2>&1; then gitleaks "$@"
   else docker run --rm -v "$PWD:/repo" -w /repo "ghcr.io/gitleaks/gitleaks:$VERSION" "$@"; fi
