@@ -17,7 +17,7 @@ Most pages are cream with dark blue text. Dark blue sections give the rhythm: a 
 |---|---|---|
 | Orange | `#FF8001` | The accent. Buttons, one key figure, one highlighted line. |
 
-Orange shows one thing at a time. If orange is everywhere, it stops pointing at anything. As a guide, keep it well under a fifth of the elements on a page. Buttons are orange and round, with white text.
+Orange shows one thing at a time. If orange is everywhere, it stops pointing at anything. Buttons are orange and round, with white text.
 
 On the platform, in Snapshots and in client reports, orange marks the brand the report is about and what matters most. Grey marks the others.
 

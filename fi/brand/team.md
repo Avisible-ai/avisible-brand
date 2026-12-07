@@ -1,6 +1,6 @@
 # Tiimi
 
-Nämä ovat [Tietoa meistä -sivulla](https://www.avisible.co/fi/about) esitellyt ihmiset. Roolit on kirjoitettu täsmälleen niin kuin sivusto ne kirjoittaa. Jos sivusto muuttuu, sivusto on oikeassa.
+Nämä ovat [Tietoa meistä -sivulla](https://www.avisible.co/fi/about) ja [lehdistösivulla](https://www.avisible.co/press) esitellyt ihmiset. Roolit on kirjoitettu täsmälleen niin kuin sivusto ne kirjoittaa. Jos sivusto muuttuu, sivusto on oikeassa.
 
 ## Perustajat
 
@@ -23,6 +23,14 @@ Johtava neuvonantaja, teknologia
 
 Antti on neuvonantajamme ja mukana käytännön työssä. Hän ohjaa teknologiavalintojamme. Hän oli perustamassa Sports Trackeria ja vastaa Suunnon digitaalisista tuotteista.
 [LinkedIn](https://www.linkedin.com/in/anttisorvari/)
+
+## Tiimissä myös
+
+**Mari Righini**
+Operatiivinen toiminta
+
+**Loc Dang**
+Kehittäjä
 
 ## Yrityksestä
 

@@ -1,6 +1,6 @@
 # The team
 
-These are the people shown on the [About page](https://www.avisible.co/about). The roles are written exactly as the site writes them. If the site changes, the site is right.
+These are the people shown on the [About page](https://www.avisible.co/about) and the [press page](https://www.avisible.co/press). The roles are written exactly as the site writes them. If the site changes, the site is right.
 
 ## Founders
 
@@ -23,6 +23,14 @@ Principal Advisor, Technology
 
 Antti is a hands-on advisor. He guides our technology choices. He co-founded Sports Tracker and leads digital product at Suunto.
 [LinkedIn](https://www.linkedin.com/in/anttisorvari/)
+
+## Also on the team
+
+**Mari Righini**
+Operations
+
+**Loc Dang**
+Developer
 
 ## About the company
 
