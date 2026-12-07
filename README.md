@@ -1,3 +1,7 @@
+> **Hello, human.** You've found the machine-readable side of Avisible. We wrote this repo for AI tools, so it's a lot of plain text. You'll have a better time on our website: **[avisible.co](https://www.avisible.co)**
+>
+> [Get a Snapshot](https://www.avisible.co/snapshot) · [Try it free for 7 days](https://app.avisible.co/signup) · [Suomeksi](https://www.avisible.co/fi)
+
 # Avisible brand repo
 
 Avisible helps companies get on AI's shortlist and win the sales that now go to their competitors. Buyers now ask AI who to choose. If AI doesn't name you, they may never find you. We show you where you stand in AI search and what to do first, in plain words. Avisible is based in Helsinki, Finland. Leandro Righini and Hannu Korpivaara founded it there in 2024.

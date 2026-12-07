@@ -46,6 +46,8 @@ if [ ! -f "$SITE_DIR/scripts/build-markdown.mjs" ]; then
   cp "$HERE/scripts/site-markdown.mjs" "$SITE_DIR/scripts/build-markdown.mjs"
 fi
 ( cd "$SITE_DIR" && node scripts/build-markdown.mjs --out "$HERE/site" --no-date )
+# Each page ends with a link to the same page on avisible.co and its next step.
+python3 scripts/add_footers.py
 
 # 3. The help guides ---------------------------------------------------------
 if [ -n "${APP_DIR:-}" ]; then

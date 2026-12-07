@@ -96,3 +96,9 @@ Look more closely after you launch a product, enter a new market or change your 
 You can run a version of this yourself: write thirty real buyer questions, ask each three times in two systems while logged out, and record which companies get named. It is tedious and it is not rigorous, but it will tell you more than you know today.
 
 If you would rather have it done properly and comparably, that is what our [Visibility Snapshot](https://www.avisible.co/) is — a fixed set of buyer questions, run repeatedly across three systems, counted by machine and read by a consultant. Either way, the important step is the first one: find out what AI already says about you, because it is saying something whether you have looked or not. Common questions about scope and cost are answered on our [FAQ page](https://www.avisible.co/faqs).
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/how-to-measure-ai-visibility). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

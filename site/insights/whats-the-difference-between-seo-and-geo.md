@@ -124,3 +124,9 @@ Read also: [Why doesn’t AI search find our company?](https://www.avisible.co/i
 Avisible measures how ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend brands, from retail and hospitality to B2B services, including in the Nordic languages.
 
 The [Visibility Snapshot](https://www.avisible.co/) uses 900 AI queries to show where AI finds your company, what it says about you and which sources it reads. Delivered in three working days, €499.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/whats-the-difference-between-seo-and-geo). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

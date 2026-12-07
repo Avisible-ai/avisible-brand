@@ -109,3 +109,9 @@ Asiakasluvut ovat Snapshoteista ja auditoinneista lokakuun 2025 ja syyskuun 2026
 - [Miksi tekoäly suosittelee kilpailijoitamme?](https://www.avisible.co/fi/insights/miksi-tekoaly-suosittelee-kilpailijoitamme)
 
 Avisible mittaa, miten ChatGPT, Gemini, Perplexity ja Google AI Overviews kuvaavat ja suosittelevat brändejä – vähittäiskaupasta ja hotelleista B2B-palveluihin, myös pohjoismaisilla kielillä. [Visibility Snapshot](https://www.avisible.co/fi) näyttää 900 tekoälykyselyn avulla, missä tilanteissa tekoäly löytää yrityksesi, mitä se sanoo sinusta ja mitä lähteitä se lukee. Toimitus kolmessa työpäivässä, 499 €.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/kuka-auttaa-korjaamaan-vaarat-tiedot-joita-tekoaly-kertoo-yrityksestamme). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

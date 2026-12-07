@@ -246,3 +246,9 @@ Avisible Tracker -tutkimus selvittää, mitä tekoäly suosittelee tietyssä kat
 [Pyydä toimistotili](https://www.avisible.co/fi/waiting-list?plan=agency)
 
 Perustamme toimistotilisi yhdessä kanssasi. Rajattomasti käyttäjiä koko tiimille.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/agencies). Toimistot pääsevät alkuun täältä: [Pyydä toimistotili](https://www.avisible.co/fi/waiting-list?plan=agency).
+<!-- FOOTER:END -->

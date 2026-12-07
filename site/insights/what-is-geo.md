@@ -81,3 +81,9 @@ What GEO does reliably do is close the gap between what you are and what AI thin
 GEO is not a replacement for SEO and it is not a rebrand of it. It is a second visibility surface with its own rules, measured separately, and currently far less contested than search results.
 
 The sensible first step is a baseline: find out what AI says about you now, who it recommends instead, and which sources shape that answer. Everything else — content, entity work, technical fixes — is guesswork until you know where you actually stand. If you want that baseline done for you, our [Visibility Snapshot](https://www.avisible.co/) puts a fixed set of buyer questions to three AI systems and reports what came back.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/what-is-geo). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

@@ -76,3 +76,9 @@ MIKÄ SOPII
 Jos luvut sanovat, että tarvitsette enemmän, kerromme sen teille.
 
 Tilaa Snapshot
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/services). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

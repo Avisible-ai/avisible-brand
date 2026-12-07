@@ -124,3 +124,9 @@ Avisible kysyy tekoälyltä markkinastasi joka päivä, kuten oikeat ihmiset kys
 Avisible kysyy tekoälyltä markkinastasi joka päivä, kuten oikeat ihmiset kysyvät. Näet, missä brändisi näkyy, ketä tekoäly suosittelee sinun sijaasi, mitä lähteitä se käyttää ja toimivatko muutoksesi.
 
 Aloita ilmainen kokeilu
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/miten-tekoaly-valitsee-minka-brandin-se-suosittelee). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

@@ -105,3 +105,9 @@ Tekoälyn vastaukset ovat dynaamisia ja vaihtelevat alustan, malliversion, käyt
 Avisible mittaa, miten ChatGPT, Gemini, Perplexity ja Google AI Overviews kuvaavat ja suosittelevat brändejä – myös pohjoismaisilla kielillä.
 
 Visibility Snapshot näyttää 900 tekoälykyselyn avulla, missä tilanteissa tekoäly löytää yrityksesi, ketä se suosittelee sen sijaan ja mitä näkyvyyden parantamiseksi kannattaa tehdä. Toimitus kolmessa työpäivässä, 499 €.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/loydettavyyskuilu-tekoaly-ei-tunnista-tarvetta). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

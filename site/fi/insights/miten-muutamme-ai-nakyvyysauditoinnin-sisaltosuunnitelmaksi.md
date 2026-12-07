@@ -106,3 +106,9 @@ Luvut ovat yksittäisistä Avisiblen auditoinneista ja Snapshot-mittauksista. Ni
 - [Kuka auttaa AI-näkyvyydessä Suomessa?](https://www.avisible.co/fi/insights/kuka-auttaa-ai-nakyvyydessa-suomessa)
 
 Avisible mittaa, miten ChatGPT, Gemini, Perplexity ja Google AI Overviews kuvaavat ja suosittelevat brändejä – vähittäiskaupasta ja hotelleista B2B-palveluihin, myös pohjoismaisilla kielillä. [Visibility Snapshot](https://www.avisible.co/fi) näyttää 900 tekoälykyselyn (100 kysymystä, kolme kierrosta, kolme tekoälyjärjestelmää) avulla, missä tilanteissa tekoäly löytää yrityksesi, mitä se sanoo sinusta ja mitä lähteitä se lukee. Toimitus kolmessa työpäivässä, 499 €.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/miten-muutamme-ai-nakyvyysauditoinnin-sisaltosuunnitelmaksi). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

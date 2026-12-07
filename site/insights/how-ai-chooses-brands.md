@@ -124,3 +124,9 @@ Avisible asks AI about your market every day, the way real people ask. It shows 
 Avisible asks AI about your market every day, the way real people ask. It shows where your brand appears, who AI recommends instead of you, which sources it uses and whether your changes are working.
 
 Start free trial
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/how-ai-chooses-brands). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

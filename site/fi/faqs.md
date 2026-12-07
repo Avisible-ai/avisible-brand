@@ -445,3 +445,9 @@ Laatu. Yksi suositus ensimmäisellä sijalla on arvokkaampi kuin useat ohimenev�
 ### Yksi käytännön vinkki?
 
 Olkaa ystävällisiä koneille. Antakaa niille faktoja — kirjoittakaa selkeästi ja todennettavasti.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/faqs). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

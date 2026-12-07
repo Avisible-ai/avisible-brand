@@ -193,3 +193,9 @@ For the Snapshot, you fill in a short form about your company after the payment.
 Avisible measures how AI assistants describe and recommend companies, from retail and hospitality to B2B services.
 
 Book a call
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/ai-visibility-services). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

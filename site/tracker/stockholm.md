@@ -103,3 +103,9 @@ See where your hotel stands on each of the 30 questions, and what to change firs
 See where my hotel stands
 
 This page shows what the AIs answered when asked questions a traveller might ask. It is not a rating of hotel quality. Hotels with the same share get the same place. Very close results count as a tie.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/tracker/stockholm). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

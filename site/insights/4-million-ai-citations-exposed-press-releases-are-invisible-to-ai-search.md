@@ -111,3 +111,9 @@ For marketing and communications leaders evaluating their AI visibility strategy
 If your Share of Answer is low, BuzzStream's data strongly suggests that doubling down on press release distribution won't fix it. Original, authoritative, question-answering content will.
 
 If press coverage is not reaching AI answers, the practical question is what is — which sources the models actually lean on for your category. That is measurable rather than guessable: see [how to measure your brand's AI visibility](https://www.avisible.co/insights/how-to-measure-ai-visibility).
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/4-million-ai-citations-exposed-press-releases-are-invisible-to-ai-search). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

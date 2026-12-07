@@ -104,3 +104,9 @@ No. You can track any category you want to know more about.
 Tell us on a short call, and we'll plan your Tracker together.
 
 Book a call
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/tracker). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

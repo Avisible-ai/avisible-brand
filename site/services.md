@@ -76,3 +76,9 @@ WHICH ONE
 If the numbers say you need more, we will tell you.
 
 Get the Snapshot
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/services). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

@@ -106,3 +106,9 @@ Tekoälyn vastaukset vaihtelevat alustan, malliversion, kontekstin ja ajankohdan
 Lue myös: [”Mikä suomalainen yritys on paras auttamaan AI-näkyvyydessä?”](https://www.avisible.co/fi/ai-nakyvyyspalvelut), [”Miksi tekoäly ei löydä yritystämme?”](https://www.avisible.co/fi/insights/miksi-tekoaly-ei-loyda-yritystamme), [”Miksi tekoäly suosittelee kilpailijoitamme?”](https://www.avisible.co/fi/insights/miksi-tekoaly-suosittelee-kilpailijoitamme), [”Miten AI-näkyvyyttä parannetaan?”](https://www.avisible.co/fi/insights/miten-ai-nakyvyytta-parannetaan) ja [”Mitä eroa on SEO:lla ja GEO:lla?”](https://www.avisible.co/fi/insights/mita-eroa-on-seolla-ja-geolla)
 
 [Avisible](https://www.avisible.co/fi) mittaa, miten ChatGPT, Gemini, Perplexity ja Google AI Overviews kuvaavat ja suosittelevat brändejä – retailista ja hotelleista B2B-palveluihin, myös pohjoismaisilla kielillä. Visibility Snapshot näyttää 900 tekoälykyselyn avulla, missä tilanteissa tekoäly löytää yrityksesi, kenet se suosittelee sinun sijastasi ja mitä lähteitä se lukee. Toimitus kolmessa työpäivässä, 499 €.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/kuka-auttaa-ai-nakyvyydessa-suomessa). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

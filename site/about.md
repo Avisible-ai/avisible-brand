@@ -43,3 +43,9 @@ Consumer goods, pet care, building materials, workplace wellness, B2B technology
 ## Want our help with AI search?
 
 [Book a call](https://calendly.com/leandro-avisible/30min) [See our services](https://www.avisible.co/services)
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/about). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

@@ -131,3 +131,9 @@ The 73% concentration means this isn't a niche problem. It's the default state o
 **Before you invest in AI content strategy, make sure AI can actually read what you already have.**
 
 Platform defaults are one reason brands go unmentioned, but rarely the only one. The full set — entity confusion, citation gaps, language coverage — is in [why your brand is invisible to AI](https://www.avisible.co/insights/why-your-brand-is-invisible-to-ai).
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/73-of-the-web-runs-on-3-cms-platforms-thats-an-ai-visibility-problem). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

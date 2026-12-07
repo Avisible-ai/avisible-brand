@@ -228,3 +228,9 @@ Avisible on tehty Helsingissä markkinoinnin ja liiketoiminnan tiimeille, jotka 
 [Aloita ilmainen kokeilu](https://app.avisible.co/signup) [Tai varaa puhelu](https://calendly.com/hannu-avisible/30min)
 
 Ensimmäinen täysi raportti heti ensimmäisenä päivänä. 7 päivää ilmaiseksi.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

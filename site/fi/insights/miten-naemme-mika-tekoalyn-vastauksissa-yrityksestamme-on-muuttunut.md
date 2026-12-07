@@ -60,3 +60,9 @@ Haluatko nähdä omat viikkosi vierekkäin? [Kokeile Avisiblea ilmaiseksi 7 päi
 ## Lue myös
 
 - [Miksi tekoäly suosittelee kilpailijoitamme?](https://www.avisible.co/fi/insights/miksi-tekoaly-suosittelee-kilpailijoitamme)
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/miten-naemme-mika-tekoalyn-vastauksissa-yrityksestamme-on-muuttunut). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

@@ -126,3 +126,9 @@ Edellinen artikkelimme esitteli tämän kuvion yhden tapauksen kautta: [Löydett
 Avisible mittaa, miten ChatGPT, Gemini, Perplexity ja Google AI Overviews kuvaavat ja suosittelevat brändejä – kaupasta ja matkailusta B2B-palveluihin, myös pohjoismaisilla kielillä.
 
 [Visibility Snapshot](https://www.avisible.co/fi) näyttää 900 tekoälykyselyn avulla, missä tilanteissa tekoäly löytää yrityksesi, ketä se suosittelee sen sijaan ja mikä kolmesta syystä on sinun. Toimitus kolmessa työpäivässä, 499 €.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/miksi-tekoaly-ei-loyda-yritystamme). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

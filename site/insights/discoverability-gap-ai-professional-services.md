@@ -105,3 +105,9 @@ AI answers are dynamic and vary by platform, model version, user context, locati
 Avisible measures how ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend brands — including in the Nordic languages.
 
 The Visibility Snapshot uses 900 AI queries to show where AI finds your company, who it recommends instead, and what to do to improve. Delivered in three working days, €499.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/discoverability-gap-ai-professional-services). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

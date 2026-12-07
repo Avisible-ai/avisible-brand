@@ -445,3 +445,9 @@ Quality. One recommendation in first position is more valuable than multiple pas
 ### One practical tip?
 
 "Be kind to machines. Give them facts." Write clearly and verifiably.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/faqs). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

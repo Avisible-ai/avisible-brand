@@ -182,3 +182,9 @@ Helsinki, Suomi
 [LinkedIn](https://www.linkedin.com/company/avisible/) [Instagram](https://www.instagram.com/avisible.co/)
 
 Avisible, a registered trade name of Capefinn Oy.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/privacy-policy). Jos ne eroavat, verkkosivu on oikeassa.
+<!-- FOOTER:END -->

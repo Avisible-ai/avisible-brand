@@ -126,3 +126,9 @@ The question isn't whether AI agents are making brand decisions. They already ar
 *Avisible helps brands identify and close AI visibility gaps — the space between how you perform in traditional search and how you're represented in AI-generated answers. If you want to understand your AI trust signal profile, [get in touch](https://www.avisible.co/contact).*
 
 Trust signals only help once you know which ones your category is being judged on. Finding that out is a measurement exercise: [how to measure your brand's AI visibility](https://www.avisible.co/insights/how-to-measure-ai-visibility) sets out the metrics and the method.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/trust-is-the-new-ranking-factor-how-ai-agents-decide-which-brands-to-recommend). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

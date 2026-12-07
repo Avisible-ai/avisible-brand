@@ -116,3 +116,9 @@ That economic incentive means adoption will be fast, well-funded, and aggressive
 The GTC keynote starts Monday at 11 a.m. PT. By Thursday, the landscape will look different. The question is whether your brand's AI visibility strategy will be ready for it.
 
 Agent platforms change who reads your site, not whether being read matters. The underlying question — whether models can identify and recommend you at all — is covered in [why your brand is invisible to AI](https://www.avisible.co/insights/why-your-brand-is-invisible-to-ai).
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/nvidias-open-source-ai-agent-platform-changes-the-brand-visibility-game). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

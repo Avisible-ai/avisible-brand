@@ -85,3 +85,9 @@ If AI names you but gets your category wrong, lists a service you retired, or qu
 These causes are not equally weighted and they are not independent. Entity confusion undermines everything downstream, so it goes first. Citation gaps usually matter more than on-site content, because they are harder to fix and slower to move. Language coverage is decisive in some markets and irrelevant in others.
 
 Which means the sequence depends on your actual diagnosis, not on a generic checklist — and the diagnosis has to come before the work. [Measuring AI visibility properly](https://www.avisible.co/insights/how-to-measure-ai-visibility) tells you which of the five is costing you most, and it is the difference between fixing the problem you have and the one that was easiest to guess at.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/why-your-brand-is-invisible-to-ai). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

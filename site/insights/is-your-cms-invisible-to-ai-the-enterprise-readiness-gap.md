@@ -135,3 +135,9 @@ Your content is only as visible as your platform allows it to be.
 *Avisible offers AI readiness audits specifically designed for enterprise marketing teams — helping you identify CMS-level barriers to AI search visibility and prioritize the changes that move the needle fastest. [Request an enterprise AI audit.]*
 
 A readiness gap is only actionable once you can see its effect on real answers. [How to measure your brand's AI visibility](https://www.avisible.co/insights/how-to-measure-ai-visibility) covers turning that into numbers you can track.
+
+<!-- FOOTER:START -->
+---
+
+This is the plain-text copy of [this page on avisible.co](https://www.avisible.co/insights/is-your-cms-invisible-to-ai-the-enterprise-readiness-gap). Want to see how AI sees you? [Try it free for 7 days](https://app.avisible.co/signup).
+<!-- FOOTER:END -->

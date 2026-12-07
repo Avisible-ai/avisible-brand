@@ -101,3 +101,9 @@ Asiakasluvut ovat Avisiblen Snapshoteista ja auditoinneista lokakuun 2025 ja syy
 - [Tekoälynäkyvyys: mitä se on ja miten sitä mitataan](https://www.avisible.co/fi/insights/tekoalynakyvyys-mita-se-on-ja-miten-sita-mitataan)
 
 Avisible mittaa, miten ChatGPT, Gemini, Perplexity ja Google AI Overviews kuvaavat ja suosittelevat brändejä – retailista ja hotelleista B2B-palveluihin, myös pohjoismaisilla kielillä. [Visibility Snapshot](https://www.avisible.co/fi) näyttää 900 tekoälykyselyn avulla, missä tilanteissa tekoäly löytää yrityksesi, mitä se sanoo sinusta ja mitä lähteitä se lukee. Toimitus kolmessa työpäivässä, 499 €.
+
+<!-- FOOTER:START -->
+---
+
+Tämä on tekstiversio [tästä sivusta avisible.co:ssa](https://www.avisible.co/fi/insights/miten-saamme-takaisin-liikenteen-jonka-menetamme-googlen-ai-overviewsille). Haluatko nähdä, miten tekoäly näkee sinut? [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup).
+<!-- FOOTER:END -->
