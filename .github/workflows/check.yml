@@ -1,6 +1,6 @@
 name: Check
 
-# Runs the banned-word and price checks on every pull request (for example a hand edit).
+# Runs the secret scan and the banned-word and price checks on every pull request (for example a hand edit).
 # The sync workflow runs the same checks itself before it opens its own pull request.
 on:
   pull_request:
@@ -19,3 +19,5 @@ jobs:
       - run: python3 scripts/check.py
         env:
           BANNED_WORDS: ${{ secrets.BANNED_WORDS }}
+      - name: Scan for secrets (gitleaks)
+        run: scripts/secret_scan.sh
