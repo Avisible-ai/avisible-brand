@@ -1,0 +1,101 @@
+name: Sync from the website and the app
+
+# Rebuilds site/, guides/ and the automatic lists from the live sources, checks
+# the result, and, if anything changed, opens a pull request and merges it.
+# The hand-written files (README intro, brand/, products/, method/, facts.*,
+# faq.md, CHANGELOG.md) are never touched: only the paths in add-paths below
+# can enter the pull request.
+#
+# Secrets (Settings > Secrets and variables > Actions):
+#   SOURCE_READ_TOKEN  fine-grained token, repository access: capefinn/avisible-ai-boost and
+#                      capefinn/Avisible-new-dash only, permission "Contents: Read-only" (nothing else).
+# Setting (Settings > Actions > General): allow GitHub Actions to create pull requests.
+# The website needs no keys to build: its articles are read from public data.
+on:
+  repository_dispatch:
+    types: [website-main-changed]
+  schedule:
+    # 04:00 UTC = 06:00 Helsinki in winter (EET, UTC+2). In summer time (EEST, UTC+3) this
+    # is 07:00 Helsinki; change it to 03:00 UTC from the end of March to the end of October.
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: brand-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the brand repo
+        uses: actions/checkout@v4
+
+      - name: Check out the website (main), read-only
+        uses: actions/checkout@v4
+        with:
+          repository: capefinn/avisible-ai-boost
+          ref: main
+          token: ${{ secrets.SOURCE_READ_TOKEN }}
+          path: _src/avisible-ai-boost
+
+      - name: Check out the app (main), read-only
+        uses: actions/checkout@v4
+        with:
+          repository: capefinn/Avisible-new-dash
+          ref: main
+          token: ${{ secrets.SOURCE_READ_TOKEN }}
+          path: _src/Avisible-new-dash
+          sparse-checkout: |
+            lib/help-guides
+            lib/saas-help-guides.ts
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: _src/avisible-ai-boost/package-lock.json
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync
+        env:
+          SITE_DIR: ${{ github.workspace }}/_src/avisible-ai-boost
+          APP_DIR: ${{ github.workspace }}/_src/Avisible-new-dash
+        run: scripts/sync.sh
+
+      - name: Check (banned words and prices)
+        run: python3 scripts/check.py --site-dir "$GITHUB_WORKSPACE/_src/avisible-ai-boost"
+        env:
+          BANNED_WORDS: ${{ secrets.BANNED_WORDS }}
+
+      - name: Open a pull request when something changed
+        id: pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/sync
+          delete-branch: true
+          add-paths: |
+            site/
+            guides/
+            fi/
+            README.md
+          commit-message: "Sync from the website and the app"
+          title: "Sync from the website and the app"
+          body: |
+            Built by `scripts/sync.sh` from the website (main) and the app's help guides (main). `scripts/check.py` passed in the same run. Only generated paths are in this pull request.
+
+      - name: Merge it
+        if: steps.pr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+        run: |
+          gh pr merge "$PR" --squash --delete-branch || gh pr merge "$PR" --squash --auto

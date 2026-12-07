@@ -1,0 +1,8 @@
+## Brand and product details (Markdown)
+
+For a fuller, plain-text version of our brand, promise and products, read the avisible-brand repository. avisible.co stays the main source; if the two ever differ, the website is right.
+
+- [avisible-brand](https://github.com/capefinn/avisible-brand): Our promise, mission, core messages, products with prices, the ARC method, facts, FAQ and the client help guides.
+- [Facts (JSON)](https://github.com/capefinn/avisible-brand/blob/main/facts.json): Company, founders, contact, plans and prices.
+- [Products](https://github.com/capefinn/avisible-brand/tree/main/products): Visibility Snapshot, monthly plans, Tracker, agencies, consulting and hotels.
+- [Help guides](https://github.com/capefinn/avisible-brand/tree/main/guides): How to use the Avisible app, step by step.

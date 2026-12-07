@@ -1,0 +1,164 @@
+{
+  "name": "Avisible",
+  "checked": "2026-12-07",
+  "source": "https://www.avisible.co",
+  "one_line": "Avisible makes AI search easy for your team.",
+  "mission": "Make sure the brand you built is the brand AI shows.",
+  "description": "Avisible helps companies get on AI's shortlist and win the sales that now go to their competitors. It shows where a company stands in AI search and what to do first, in plain words.",
+  "definition": "avisible (adjective): visible to AI; correctly recognised, accurately described and confidently recommended by AI systems.",
+  "founded": 2024,
+  "location": {
+    "city": "Helsinki",
+    "country": "Finland"
+  },
+  "legal_entity": {
+    "name": "Capefinn Oy",
+    "business_id": "2232520-1",
+    "note": "Avisible is a registered auxiliary trade name of Capefinn Oy."
+  },
+  "people": [
+    {
+      "name": "Leandro Righini",
+      "role": "Co-founder, product and AI search strategy"
+    },
+    {
+      "name": "Hannu Korpivaara",
+      "role": "Co-founder, business development and consulting"
+    },
+    {
+      "name": "Antti Sorvari",
+      "role": "Principal Advisor, Technology"
+    }
+  ],
+  "contact": {
+    "email": [
+      "leandro@avisible.co",
+      "hannu@avisible.co"
+    ],
+    "phone": "+358 45 130 9897",
+    "book_a_call": "https://calendly.com/leandro-avisible/30min",
+    "linkedin": "https://www.linkedin.com/company/avisible/"
+  },
+  "currency": "EUR",
+  "prices_exclude_vat": true,
+  "products": [
+    {
+      "name": "Visibility Snapshot",
+      "type": "one-off report",
+      "price_eur": 499,
+      "delivery_working_days": 3,
+      "scope": "one brand, one market, 100 buyer questions, 3 named competitors",
+      "url": "https://www.avisible.co/snapshot"
+    },
+    {
+      "name": "Avisible platform",
+      "type": "monthly plans",
+      "from_price_eur_per_month": 99,
+      "free_days": 7,
+      "free_days_apply_to": "Starter",
+      "url": "https://www.avisible.co/pricing",
+      "signup_url": "https://app.avisible.co/signup",
+      "plans": [
+        {
+          "name": "Starter",
+          "price_eur_per_month": 99,
+          "markets": 1,
+          "competitors": 8,
+          "seats": 3,
+          "extra_market_eur_per_month": 99
+        },
+        {
+          "name": "Growth",
+          "price_eur_per_month": 249,
+          "markets": 2,
+          "competitors": 15,
+          "seats": 8,
+          "extra_market_eur_per_month": 119
+        },
+        {
+          "name": "Pro",
+          "price_eur_per_month": 499,
+          "markets": 3,
+          "competitors": 25,
+          "seats": 20,
+          "extra_market_eur_per_month": 139
+        }
+      ],
+      "every_plan_includes": [
+        "100 buyer questions per market",
+        "every market asked every day",
+        "first full report on day one",
+        "weekly report in the app and as PDF",
+        "action plan with content briefs",
+        "weekly summary e-mail"
+      ]
+    },
+    {
+      "name": "Avisible for agencies",
+      "type": "agency plans",
+      "url": "https://www.avisible.co/agencies",
+      "plans": [
+        {
+          "name": "Agency 1",
+          "client_brands": 2,
+          "price_eur_per_month": 199
+        },
+        {
+          "name": "Agency 2",
+          "client_brands": 5,
+          "price_eur_per_month": 449
+        },
+        {
+          "name": "Agency 3",
+          "client_brands": 12,
+          "price_eur_per_month": 899
+        }
+      ],
+      "snapshot_for_client_brand_eur": 349,
+      "unlimited_team_logins": true
+    },
+    {
+      "name": "Avisible Tracker",
+      "type": "category research",
+      "price": "quoted after a short call",
+      "url": "https://www.avisible.co/tracker"
+    },
+    {
+      "name": "Consulting and audits",
+      "type": "advisory",
+      "price": "priced per project, estimate after a 30-minute call",
+      "url": "https://www.avisible.co/services"
+    },
+    {
+      "name": "Avisible for Hotels",
+      "type": "vertical offer on the monthly plans",
+      "url": "https://www.avisible.co/hotels"
+    }
+  ],
+  "method": {
+    "name": "ARC",
+    "stages": [
+      {
+        "stage": "Awareness",
+        "buyer_question": "Who should I choose?"
+      },
+      {
+        "stage": "Reputation",
+        "buyer_question": "What is this brand like?"
+      },
+      {
+        "stage": "Conversion",
+        "buyer_question": "How do I buy from them?"
+      }
+    ]
+  },
+  "links": {
+    "site": "https://www.avisible.co",
+    "pricing": "https://www.avisible.co/pricing",
+    "about": "https://www.avisible.co/about",
+    "faqs": "https://www.avisible.co/faqs",
+    "press": "https://www.avisible.co/press",
+    "machine_profile": "https://www.avisible.co/machine.json",
+    "llms_txt": "https://www.avisible.co/llms.txt"
+  }
+}
