@@ -125,6 +125,31 @@
       "url": "https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-icon.png"
     }
   ],
+  "founders": [
+    {
+      "name": "Leandro Righini",
+      "role": {
+        "en": "Co-founder, product and AI search strategy",
+        "fi": "Perustaja, tuote ja tekoälyhaun strategia"
+      },
+      "linkedin": "https://www.linkedin.com/in/leandro-righini/"
+    },
+    {
+      "name": "Hannu Korpivaara",
+      "role": {
+        "en": "Co-founder, business development and consulting",
+        "fi": "Perustaja, liiketoiminnan kehitys ja konsultointi"
+      },
+      "linkedin": "https://www.linkedin.com/in/hannu-korpivaara-b5500a10/"
+    }
+  ],
+  "profiles": {
+    "linkedin": "https://www.linkedin.com/company/avisible",
+    "instagram": "https://www.instagram.com/avisible.co/",
+    "youtube": "https://www.youtube.com/@avisibleco",
+    "github": "https://github.com/Avisible-ai",
+    "brand_repo": "https://github.com/Avisible-ai/avisible-brand"
+  },
   "logo_downloads": "https://www.avisible.co/press",
   "visi": [
     {
