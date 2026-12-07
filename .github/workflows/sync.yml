@@ -11,6 +11,10 @@ name: Sync from the website and the app
 #                      capefinn/Avisible-new-dash only, permission "Contents: Read-only" (nothing else).
 # Setting (Settings > Actions > General): allow GitHub Actions to create pull requests.
 # The website needs no keys to build: its articles are read from public data.
+#
+# Both keys are believed to expire on 6 Dec 2027 (reminder on the Work Dashboard for
+# 6 Nov 2027). If a key stops working earlier, the first step says so in plain words,
+# and any failed run opens (or adds to) an issue titled "Brand repo sync failed".
 on:
   repository_dispatch:
     types: [website-main-changed]
@@ -19,10 +23,16 @@ on:
     # is 07:00 Helsinki; change it to 03:00 UTC from the end of March to the end of October.
     - cron: "0 4 * * *"
   workflow_dispatch:
+    inputs:
+      test_failure:
+        description: "Fail on purpose after the key check, to test the failure issue"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
   pull-requests: write
+  issues: write   # a failed run opens an issue, so nobody misses it (7 Dec 2026)
 
 concurrency:
   group: brand-sync
@@ -33,6 +43,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Check that the read key still works
+        env:
+          TOKEN: ${{ secrets.SOURCE_READ_TOKEN }}
+        run: |
+          for repo in capefinn/avisible-ai-boost capefinn/Avisible-new-dash; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $TOKEN" "https://api.github.com/repos/$repo")
+            if [ "$code" != "200" ]; then
+              echo "::error::The key SOURCE_READ_TOKEN no longer works for $repo (GitHub answered $code). It has probably expired or lost access. Make a new fine-grained key (owner capefinn; repos avisible-ai-boost and Avisible-new-dash; Contents read-only) and save it as SOURCE_READ_TOKEN in this repo's Actions secrets."
+              exit 1
+            fi
+          done
+          echo "SOURCE_READ_TOKEN works for both repos."
+
+      - name: Fail on purpose (test run only)
+        if: inputs.test_failure
+        run: |
+          echo "::error::Test run: failing on purpose to check that a failed run opens an issue."
+          exit 1
+
       - name: Check out the brand repo
         uses: actions/checkout@v4
 
@@ -99,3 +128,17 @@ jobs:
           PR: ${{ steps.pr.outputs.pull-request-number }}
         run: |
           gh pr merge "$PR" --squash --delete-branch || gh pr merge "$PR" --squash --auto
+
+      - name: Open an issue when the run fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body="The automatic update of this repo failed on $(TZ=Europe/Helsinki date '+%-d %b %Y at %H:%M') Helsinki time. If the first step failed, a key has expired or lost access: its message says which key and how to replace it. Otherwise the run log shows the step that failed: $RUN"
+          n=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "Brand repo sync failed in:title" --json number --jq '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" -R "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh issue create -R "$GITHUB_REPOSITORY" --title "Brand repo sync failed" --body "$body"
+          fi
