@@ -170,6 +170,31 @@ Snapshot asiakasbrändille: 349 €, normaalisti 499 €.
 
 Hinnat eivät sisällä arvonlisäveroa.
 
+Lisäpalvelu
+
+## Oma logosi sovellukseen ja raportteihin
+
+Asiakkaasi näkevät brändisi aina, kun he käyttävät sovellusta.
+
+### Miksi tämä kannattaa
+
+Asiakkaasi ovat jo antaneet markkinointinsa sinun hoitoosi. Nyt myös heidän tekoälyhaun raporttinsa tulevat sinulta. Myy AI-näkyvyyttä osana omaa palveluasi.
+
+### Näin pääset alkuun
+
+Kerro meille, että haluat lisäpalvelun. Otamme sen käyttöön tililläsi, ja sinä lisäät logosi ja värisi asetuksissa (Settings). Asiakkaasi näkevät logosi, kun he kirjautuvat seuraavan kerran.
+
+- **Logosi sovelluksessa.** Asiakkaasi näkevät logosi heti kirjautuessaan. Alareunassa on pieni ”Powered by Avisible” -rivi.
+- **Oma ilme.** Valitse selkeä mustavalkoinen ilme tai lisää oma brändivärisi.
+- **Logosi raporteissa.** Logosi näkyy viikoittaisessa sähköpostissa ja raporteissa, jotka asiakkaasi lataavat.
+- **Kaikki asiakasbrändit kerralla.** Lisää logo kerran, niin se näkyy jokaisessa tilisi asiakasbrändissä.
+
+200 € kuukaudessa toimistopakettisi lisäksi.
+
+Kysy lisäpalvelusta
+
+Hinnat eivät sisällä arvonlisäveroa.
+
 ## Toimistojen kysymyksiä
 
 ### Kenelle Avisiblen toimistopaketti on tarkoitettu?
@@ -198,7 +223,7 @@ Jokainen Avisibleen lisäämäsi asiakasbrändi saa ensimmäisen täyden raporti
 
 ### Voimmeko antaa Avisible-raportin asiakkaallemme?
 
-Kyllä. Visibility Snapshotin, jonka tilaat asiakasbrändille, saa antaa asiakkaalle, jolle se on tehty, osana työtäsi tälle asiakkaalle (ks. [käyttöehdot](https://www.avisible.co/terms)). Päivittäisestä seurannasta voit ladata minkä tahansa asiakasbrändin koko raportin PDF-tiedostona ja käyttää tuloksia työssäsi tälle asiakkaalle, mutta ei erillisenä tuotteena (ks. [tilausehdot](https://www.avisible.co/subscription-terms)). Molemmissa raporteissa säilyy Avisiblen nimi.
+Kyllä. Visibility Snapshotin, jonka tilaat asiakasbrändille, saa antaa asiakkaalle, jolle se on tehty, osana työtäsi tälle asiakkaalle (ks. [käyttöehdot](https://www.avisible.co/terms)). Päivittäisestä seurannasta voit ladata minkä tahansa asiakasbrändin koko raportin PDF-tiedostona ja käyttää tuloksia työssäsi tälle asiakkaalle, mutta ei erillisenä tuotteena (ks. [tilausehdot](https://www.avisible.co/subscription-terms)). Molemmissa raporteissa on Avisiblen nimi. Jos tililläsi on oman logon lisäpalvelu, sovelluksesta ladatuissa raporteissa on sinun logosi.
 
 ### Miten toimisto pääsee alkuun Avisiblen kanssa?
 

@@ -106,6 +106,8 @@ You pay by card through Stripe. If you're a Finnish or EU business and need an i
 
 For agencies: every client brand, tracked every day, from one agency account.
 
+Add-on for agencies: your logo in the app and on your reports, €200 a month on top of your agency plan.
+
 See agency plans
 
 ## Know where you stand,  and what to do first.

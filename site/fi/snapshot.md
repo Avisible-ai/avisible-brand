@@ -134,6 +134,10 @@ Snapshot-asiakas
 
 **Joel Wynne** General Manager, Gatehouse Commercials
 
+> Travellers now ask ChatGPT and similar tools where to stay before they ever open a booking site. We had no idea how Bayview showed up in those answers until we worked with Avisible. Leandro and his team gave us a clear picture of where we stood, where competitors were being recommended ahead of us, and what to fix. For an independent hotel competing with the big brands, this is a channel we can no longer ignore. Avisible made it practical.
+
+**Ryan Goodman** Director, Bayview Hotel, Plettenberg Bay
+
 > The Avisible report gave great insight into our Share of Voice in AI search, the content analysis was particularly useful for us to be able to see what's working and what to work on in our site. We got a really clear and actionable list of recommendations from the team!
 
 **Jarno Haikonen** CEO, Naava

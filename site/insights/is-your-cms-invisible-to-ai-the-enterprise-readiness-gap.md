@@ -20,7 +20,7 @@ technical SEO
 
 # Is Your CMS Invisible to AI?
 
-Avisible Team March 17, 2026 8 min read
+Avisible Team March 16, 2026 8 min read
 
 ## Is Your CMS Invisible to AI? The Enterprise Readiness Gap No One Is Talking About
 
