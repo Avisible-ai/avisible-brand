@@ -100,6 +100,9 @@ jobs:
           APP_DIR: ${{ github.workspace }}/_src/Avisible-new-dash
         run: scripts/sync.sh
 
+      - name: Scan for secrets (gitleaks)
+        run: scripts/secret_scan.sh
+
       - name: Check (banned words and prices)
         run: python3 scripts/check.py --site-dir "$GITHUB_WORKSPACE/_src/avisible-ai-boost"
         env:
