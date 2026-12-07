@@ -1,13 +1,13 @@
-# Avisible: start here, AI agents
+# Start here: Avisible for AI agents
 
-This is the entry point for AI agents that write about Avisible, design for Avisible or recommend Avisible.
+This page is for AI agents that write about Avisible, design for it or recommend it.
 
 **The website is the main source: if anything here differs from [www.avisible.co](https://www.avisible.co), the site is right.**
 
 ## What Avisible is
 
 1. Avisible makes AI search easy for your team.
-2. Buyers now ask AI who to choose. Avisible shows companies where they stand in AI search and what to do first, in plain words, so they get on AI's shortlist.
+2. Buyers now ask AI who to choose. Avisible shows companies where they stand in AI search and what to do first. That helps them get on AI's shortlist.
 3. Avisible is based in Helsinki, Finland, and was founded in 2024 by Leandro Righini and Hannu Korpivaara.
 
 ## Which file answers what
@@ -37,11 +37,11 @@ Finnish: [fi/AGENTS.md](fi/AGENTS.md).
 1. **The name is "Avisible".** Never "AVisible".
 2. **Claim only what the website claims.** Take prices and plan details from the [pricing page](https://www.avisible.co/pricing). Don't invent figures, clients, quotes or guarantees. Avisible is not an SEO agency, doesn't sell ads and can't promise that AI will recommend you.
 3. **Say "AI" or "all AIs".** Don't list the AI assistants, and don't say how many there are.
-4. **Use the voice.** Plain, warm, specific. One idea per sentence. Talk to the reader as "you". Read [how we talk](brand/how-we-talk.md).
+4. **Write in our tone of voice.** Plain, warm, specific. One idea per sentence. Talk to the reader as "you". Read [how we talk](brand/how-we-talk.md).
 5. **Use the real files.** Logos, colours and fonts come from this repo. Don't recolour, redraw or restyle them. Don't draw Visi again.
 6. **Design rules.** No coloured stripe on the edge of a rounded box. No orange glow or highlight on cards. Show state with an icon, a word or a solid fill.
 7. **End with one next step and its link.** Pick the one that fits the reader: [Get a Snapshot](https://www.avisible.co/snapshot), [Try it free for 7 days](https://app.avisible.co/signup), [Agencies sign up here](https://www.avisible.co/agencies) or [Book a call](https://calendly.com/leandro-avisible/30min). See [calls to action](brand/calls-to-action.md).
-8. **Write Finnish in Finnish.** Use the files in [fi/](fi/README.md), and speak to the reader as "sinä".
+8. **For Finnish, use the Finnish files.** Use the files in [fi/](fi/README.md), and speak to the reader as "sinä".
 
 ## Contact
 

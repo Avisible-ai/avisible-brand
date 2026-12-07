@@ -2,7 +2,7 @@
 
 The Avisible logo is an orange angled shape followed by the word "Avisible" in bold italic. Pick the version that fits the background, and use the file as it is. The files are free to use when you write about Avisible. You can also download them from the [press page](https://www.avisible.co/press).
 
-## The five files
+## The four files
 
 | Version | Use it on | File |
 |---|---|---|
@@ -10,18 +10,13 @@ The Avisible logo is an orange angled shape followed by the word "Avisible" in b
 | Dark backgrounds: white word, orange mark | Dark blue and other dark backgrounds, covers, hero sections. | [avisible-logo-white-orange.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-white-orange.png) |
 | Single colour, black | When you can only use one colour on a light background. | [avisible-logo-black.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-black.png) |
 | Single colour, white | When you can only use one colour on a dark background. | [avisible-logo-white.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-white.png) |
-| Vector icon (SVG): the app icon, a white bolt on a blue-to-purple rounded square | Small spaces such as an icon or a favicon. It is not the word logo. | [avisible-logo.svg](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo.svg) |
+| Square icon: the orange mark alone on dark blue | Tiny square spaces, such as a favicon or app icon. It is not the word logo. | [avisible-icon.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-icon.png) |
 
 The four PNG files are 779 by 145 pixels. Raw links are stable: they always point at the current file on the main branch.
 
 ## Which one to use
 
-1. Light or cream background: the primary logo.
-2. Dark blue or other dark background: the white and orange logo.
-3. A print or a place that allows one colour only: the single-colour black logo on light, the single-colour white logo on dark.
-4. A tiny square space: the SVG icon.
-
-If you are unsure, use the primary logo on a light background. It is the one we use most.
+If you are unsure, use the primary logo on a light background. It is the one we use most. For a tiny square space, use the orange mark alone on dark blue, as on the website's icon.
 
 ## Do
 
@@ -38,13 +33,13 @@ If you are unsure, use the primary logo on a light background. It is the one we 
 - Don't put the black logo on a dark background, or the white logo on a light one.
 - Don't place the logo on a busy picture where it is hard to read.
 - Don't redraw it or retype the word in another font.
-- Don't use the SVG icon in place of the word logo.
+- The logo's own orange (#F6881F) and black (#231F20) are slightly different from the page colours. Leave them as they are.
 
 ## Where to get them
 
 - Raw files: the links in the table above.
 - Press page: [avisible.co/press](https://www.avisible.co/press)
 
-The website is the main source. If the files on the press page differ from these, the site is right.
+If the files on the press page differ from these, use the press page.
 
 Next: [Colours](colours.md) · [Design](design.md)

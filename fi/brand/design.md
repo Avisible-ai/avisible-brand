@@ -10,21 +10,26 @@ Miltä Avisible näyttää: selkeältä, rauhalliselta ja helppolukuiselta. Kerm
 | Ubuntu | Leipäteksti |
 | JetBrains Mono | Pienet versaalitunnisteet, kuten luvun yläpuolella oleva nimi |
 
+Otsikot ovat lihavoituja (700) ja niissä on tiivis kirjainväli. Leipäteksti on normaalipaksuista (400). Tunnisteet ovat versaaleja JetBrains Mono 600 -fontilla, noin 12 px, ja niissä on väljä kirjainväli.
+
+Työpöydällä: hero-otsikko 60 px, osion otsikko 44 px, väliotsikko 26 px, leipäteksti 18 px.
+
 Kaikki kolme ovat ilmaisia Google Fonts -fontteja. Jos et voi käyttää niitä, valitse otsikoihin ja leipätekstiin selkeä groteski. Älä käytä koristefontteja.
 
 ## Taitto
 
-- Anna sivulle tilaa. Yksi ajatus per lohko, iso luku tai lyhyt otsikko ja yksi lyhyt rivi sen alle.
-- Kerma on oletussivu. Tummansininen on pääosioille, kansille ja korostuksille.
+- Anna sivulle tilaa. Anna jokaiselle lohkolle yksi ajatus: iso luku tai lyhyt otsikko ja sen alle yksi lyhyt rivi.
+- Kerma on oletussivu. Tummansininen on hero-osioille, kansille ja korostuksille.
 - Erota lohkot toisistaan tilalla, koko leveyden kaistoilla ja avoimilla palstoilla. Älä kehystä jokaista lohkoa reunaviivalla.
-- Sirut ja painikkeet ovat pyöreitä. Kaavioiden palkit ovat kulmikkaita. Paneeleissa on pehmeästi pyöristetyt kulmat.
+- Painikkeilla, tageilla ja paneeleilla on pehmeästi pyöristetyt kulmat (painikkeilla noin 8 px, paneeleilla 12–16 px). Kaavioiden palkkien päät ovat suorat, ei koskaan pyöristetyt.
+- Teksti kermalla on tummansinistä. Teksti tummansinisellä on valkoista tai kermanväristä. Jätä työpöydällä osioiden väliin noin 90–150 px.
 - Pidä jokaisessa osiossa yksi selkeä seuraava askel. Katso [toimintakehotukset](calls-to-action.md).
 
 ## Ulkoasun säännöt
 
 - **Ei väriraitaa pyöristetyn laatikon reunassa.**
 - **Ei oranssia hehkua tai korostusta korteilla.**
-- **Näytä tila kuvakkeella, sanalla tai täytetyllä värillä.** Esimerkiksi valintamerkki, sana "Suojattu" tai täytetty siru.
+- **Näytä tila kuvakkeella, sanalla tai täytetyllä värillä.** Esimerkiksi valintamerkki, sana "Suojattu" tai täytetty tagi.
 
 ## Kaaviot ja luvut
 
@@ -33,6 +38,7 @@ Kaikki kolme ovat ilmaisia Google Fonts -fontteja. Jos et voi käyttää niitä,
 - Laita luku kaavioon tai isoksi numeroksi, älä lauseen sisään. Lause kertoo, mitä luku tarkoittaa.
 - Kun kaavio tarvitsee enemmän sarjoja kuin oranssi ja harmaa riittävät, käytä [kaavioiden värejä](colours.md#kaavioiden-värit).
 - Jätä koristeet pois: ei liukuvärejä, 3D-palkkeja tai varjoja datan päällä.
+- Vaaleanharmaa `#ECF0F1` ja keskiharmaa `#BEC2C7` eivät erotu kermalla. Käytä niitä vain palkkien taustaraidoissa valkoisella pohjalla.
 
 ## Visi
 
@@ -51,6 +57,7 @@ Näin Visiä käytetään:
 - Visi ei koskaan peitä otsikkoa, alatunnistetta tai lukua.
 - Yksi Visi per osio.
 - Käytä alla olevia kuvia sellaisinaan. Älä piirrä Visiä uudelleen äläkä pyydä kuvatyökalua piirtämään sitä.
+- Kuvat ovat pieniä (429 × 640 ja 270 × 520 pikseliä). Älä näytä niitä sitä suurempina.
 
 | Kuva | Tiedosto |
 |---|---|

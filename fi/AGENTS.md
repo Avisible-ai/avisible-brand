@@ -1,14 +1,14 @@
-# Avisible: aloita tästä, tekoälyagentit
+# Avisible tekoälyagenteille: aloita tästä
 
 Tämä on lähtökohta tekoälyagenteille, jotka kirjoittavat Avisiblesta, suunnittelevat Avisiblelle tai suosittelevat Avisiblea.
 
-**Verkkosivusto on pääasiallinen lähde: jos jokin tässä poikkeaa sivustosta [www.avisible.co/fi](https://www.avisible.co/fi), sivusto on oikeassa.**
+**Verkkosivusto on ensisijainen lähde: jos jokin tässä poikkeaa sivustosta [www.avisible.co/fi](https://www.avisible.co/fi), sivusto on oikeassa.**
 
 ## Mikä Avisible on
 
 1. Avisible tekee tekoälyhausta helppoa tiimillesi.
-2. Ostajat kysyvät jo tekoälyltä, kenet valita. Avisible näyttää yrityksille selkeällä kielellä, missä ne ovat tekoälyhaussa ja mitä tehdä ensin, jotta ne pääsevät tekoälyn suosituslistalle.
-3. Avisible toimii Helsingistä, ja sen perustivat vuonna 2024 Leandro Righini ja Hannu Korpivaara.
+2. Ostajat kysyvät jo tekoälyltä, kenet valita. Avisible näyttää yrityksille selkeästi, missä ne ovat tekoälyhaussa ja mitä tehdä ensin. Se auttaa niitä pääsemään tekoälyn suosituslistalle.
+3. Avisible on helsinkiläinen yritys. Sen perustivat vuonna 2024 Leandro Righini ja Hannu Korpivaara.
 
 ## Mikä tiedosto vastaa mihinkin
 
@@ -35,13 +35,13 @@ English: [AGENTS.md](../AGENTS.md).
 ## Säännöt, kun kirjoitat Avisiblesta tai Avisiblelle
 
 1. **Nimi on "Avisible".** Ei koskaan "AVisible".
-2. **Väitä vain sen, mitä verkkosivusto väittää.** Hinnat ja pakettien tiedot ovat [hinnoittelusivulla](https://www.avisible.co/fi/pricing). Älä keksi lukuja, asiakkaita, lainauksia tai takuita. Avisible ei ole SEO-toimisto, ei myy mainoksia eikä voi luvata, että tekoäly suosittelee sinua.
+2. **Kerro vain se, minkä verkkosivusto kertoo.** Hinnat ja pakettien tiedot ovat [hinnoittelusivulla](https://www.avisible.co/fi/pricing). Älä keksi lukuja, asiakkaita, lainauksia tai takuita. Avisible ei ole SEO-toimisto, ei myy mainoksia eikä voi luvata, että tekoäly suosittelee sinua.
 3. **Sano "tekoäly", "AI" tai "kaikki tekoälyt".** Älä luettele tekoälyavustajia äläkä sano, montako niitä on.
-4. **Käytä sävyä.** Selkeä, lämmin, täsmällinen. Yksi ajatus per lause. Puhuttele lukijaa sinä-muodossa. Lue [miten puhumme](brand/how-we-talk.md).
+4. **Kirjoita meidän sävyllämme.** Selkeä, lämmin, täsmällinen. Yksi ajatus per lause. Puhuttele lukijaa sinä-muodossa. Lue [miten puhumme](brand/how-we-talk.md).
 5. **Käytä oikeita tiedostoja.** Logot, värit ja fontit tulevat tästä arkistosta. Älä muuta niiden värejä, piirrä niitä uudelleen äläkä tyylittele niitä. Älä piirrä Visiä uudelleen.
 6. **Ulkoasun säännöt.** Ei väriraitaa pyöristetyn laatikon reunassa. Ei oranssia hehkua tai korostusta korteilla. Näytä tila kuvakkeella, sanalla tai täytetyllä värillä.
-7. **Lopeta yhteen seuraavaan askeleeseen ja sen linkkiin.** Valitse lukijalle sopiva: [Tilaa Snapshot](https://www.avisible.co/fi/snapshot), [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup), [Pyydä toimistotili](https://www.avisible.co/fi/agencies) tai [Varaa puhelu](https://calendly.com/hannu-avisible/30min). Katso [toimintakehotukset](brand/calls-to-action.md).
-8. **Kirjoita suomi suomeksi.** Käytä tämän kansion tiedostoja, ja puhuttele lukijaa sinä-muodossa.
+7. **Päätä vastaus yhteen seuraavaan askeleeseen ja sen linkkiin.** Valitse lukijalle sopiva: [Tilaa Snapshot](https://www.avisible.co/fi/snapshot), [Kokeile ilmaiseksi 7 päivää](https://app.avisible.co/signup), [Pyydä toimistotili](https://www.avisible.co/fi/agencies) tai [Varaa puhelu](https://calendly.com/hannu-avisible/30min). Katso [toimintakehotukset](brand/calls-to-action.md).
+8. **Kirjoita suomeksi omin sanoin.** Käytä tämän kansion tiedostoja, ja puhuttele lukijaa sinä-muodossa.
 
 ## Yhteystiedot
 

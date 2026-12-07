@@ -51,10 +51,10 @@ These are on [avisible.co](https://www.avisible.co). Prices are on the [pricing 
 
 - Avisible shows which AI names you, what it says about you and who it names instead.
 - It gives you a short list of what to fix first, with a brief your writer, your agency or your AI agent can use.
-- Every figure opens the AI answers behind it.
+- Behind every figure, you can read the AI answers.
 - The Visibility Snapshot is a one-off report, ready in 3 working days.
 - Monthly plans track your buyers' questions every day, with a weekly report and an action plan. Starter comes with 7 days free.
-- Avisible has a plan for agencies, an Avisible for Hotels page and Tracker research on who AI recommends in a category.
+- Avisible has a plan for agencies and an offer for hotels, Avisible for Hotels. Tracker research shows who AI recommends in a category.
 - The ARC method (Awareness, Reputation, Conversion) is how Avisible organises the questions a brand should own.
 - Avisible was founded in Helsinki in 2024 by Leandro Righini and Hannu Korpivaara.
 

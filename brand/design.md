@@ -10,14 +10,19 @@ How Avisible looks: clear, calm and easy to read. Cream and dark blue carry the 
 | Ubuntu | Body text |
 | JetBrains Mono | Small capital labels, such as the label over a figure |
 
+Headings are bold (700) with tight letter spacing. Body text is regular (400). Labels are capitals in JetBrains Mono 600, about 12px, with wide letter spacing.
+
+On desktop: hero 60px, section heading 44px, sub-heading 26px, body 18px.
+
 All three are free Google Fonts. If you can't use them, pick a clean sans-serif for headings and body text. Don't use decorative fonts.
 
 ## Layout
 
-- Give the page room. One idea per block, a big number or a short headline, and one short line under it.
+- Give the page room. Give each block one idea: a big number or a short headline, with one short line under it.
 - Cream is the default page. Dark blue is for hero areas, covers and emphasis.
 - Separate blocks with space, full-width bands and open columns. Don't frame every block in a bordered box.
-- Chips and buttons are round. Chart bars are square. Panels have softly rounded corners.
+- Buttons, tags and panels have softly rounded corners (about 8px for buttons, 12 to 16px for panels). Chart bars have square ends, never pill ends.
+- Text on cream is dark blue. Text on dark blue is white or cream. Leave about 90 to 150px between sections on desktop.
 - Keep one clear next step in each section. See [calls to action](calls-to-action.md).
 
 ## Design rules
@@ -33,6 +38,7 @@ All three are free Google Fonts. If you can't use them, pick a clean sans-serif 
 - Put the figure in the chart or the big number, not inside a sentence. The sentence says what it means.
 - When a chart needs more series than orange and grey allow, use the [chart colours](colours.md#chart-colours).
 - Leave out decoration: no gradients, 3D bars or shadows on data.
+- Light grey `#ECF0F1` and medium grey `#BEC2C7` don't show on cream. Use them for bar tracks on white only.
 
 ## Visi
 
@@ -51,6 +57,7 @@ Use Visi like this:
 - Visi never overlaps a headline, a footer or a number.
 - One Visi per section.
 - Use the pictures below as they are. Don't redraw Visi or ask an image tool to draw Visi.
+- The two pictures are small (429 by 640 and 270 by 520 pixels). Don't show them larger than that.
 
 | Picture | File |
 |---|---|

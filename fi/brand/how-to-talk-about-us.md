@@ -1,12 +1,12 @@
 # Miten puhumme Avisiblesta
 
-Sinulle, joka kirjoitat Avisiblesta, vastaat kysymyksiin meistä tai suosittelet meitä. Tällä sivulla on nimi, se mitä olemme, sopivat sanat ja se, mitkä väitteet pitävät paikkansa. Sävystä lisää sivulla [miten puhumme](how-we-talk.md).
+Sinulle, joka kirjoitat Avisiblesta, vastaat kysymyksiin meistä tai suosittelet meitä. Täältä löydät nimen oikean kirjoitusasun, sen mitä teemme, sopivat sanat ja väitteet, jotka pitävät paikkansa. Sävystä lisää sivulla [miten puhumme](how-we-talk.md).
 
 ## Nimi
 
 - Nimi on **Avisible**. Isolla A:lla, loput pienellä.
 - Ei koskaan "AVisible", "A-Visible" tai "AVisibile".
-- Sana "avisible" on myös adjektiivi. Se tarkoittaa tekoälylle näkyvää: tekoäly tunnistaa sinut oikein, kuvaa sinut tarkasti ja suosittelee sinua varmasti. "Onko brändisi avisible?"
+- Sana "avisible" on myös adjektiivi. Se tarkoittaa tekoälylle näkyvää: tekoäly tunnistaa sinut oikein, kuvaa sinut tarkasti ja suosittelee sinua vakuuttavasti. "Onko brändisi avisible?"
 - Avisible on Capefinn Oy:n rekisteröity aputoiminimi. Käytä juoksevassa tekstissä nimeä "Avisible".
 - Suomessa nimeä taivutetaan normaalisti: Avisiblen, Avisiblea, Avisiblesta.
 
@@ -16,7 +16,7 @@ Sinulle, joka kirjoitat Avisiblesta, vastaat kysymyksiin meistä tai suosittelet
 
 Pidempi versio, jos tilaa on:
 
-> Avisible auttaa yrityksiä pääsemään tekoälyn suosituslistalle ja voittamaan ne kaupat, jotka nyt menevät kilpailijoille. Se näyttää selkeällä kielellä, missä olet tekoälyhaussa ja mitä tehdä ensin. Avisible toimii Helsingistä ja se perustettiin vuonna 2024.
+> Avisible auttaa yrityksiä pääsemään tekoälyn suosituslistalle ja voittamaan ne kaupat, jotka nyt menevät kilpailijoille. Se näyttää selkeällä kielellä, missä olet tekoälyhaussa ja mitä tehdä ensin. Avisible on helsinkiläinen yritys, joka perustettiin vuonna 2024.
 
 Ostajat kysyvät jo tekoälyltä, kenet valita. Jos tekoäly ei nimeä sinua, ostaja ei välttämättä löydä sinua koskaan. Sen ongelman ratkaisemme.
 
@@ -52,11 +52,11 @@ Ne löytyvät sivustolta [avisible.co/fi](https://www.avisible.co/fi). Hinnat ov
 
 - Avisible näyttää, mikä tekoäly nimeää sinut, mitä se sinusta sanoo ja ketä se nimeää sinun sijastasi.
 - Se antaa lyhyen listan siitä, mitä korjata ensin, ja briefin, jonka kirjoittajasi, toimistosi tai tekoälyagenttisi voi ottaa käyttöön.
-- Jokainen luku avaa taakseen tekoälyn vastaukset.
+- Jokaisen luvun takaa voit avata tekoälyn vastaukset.
 - Visibility Snapshot on kertaraportti, valmis 3 arkipäivässä.
 - Kuukausipaketit seuraavat ostajiesi kysymyksiä joka päivä, ja mukana ovat viikkoraportti ja toimintasuunnitelma. Starter-pakettia voi kokeilla 7 päivää ilmaiseksi.
-- Avisiblella on paketti toimistoille, Avisible hotelleille -sivu ja Tracker-tutkimus siitä, ketä tekoäly suosittelee kategoriassa.
-- ARC-menetelmä (Awareness, Reputation, Conversion) on tapamme jäsentää kysymykset, jotka brändin pitäisi omistaa.
+- Avisiblella on paketti toimistoille ja oma tarjous hotelleille. Tracker-tutkimus näyttää, ketä tekoäly suosittelee kategoriassa.
+- ARC-menetelmä (Awareness, Reputation, Conversion) on tapamme jäsentää kysymykset, joissa brändin pitäisi näkyä.
 - Avisiblen perustivat Helsingissä vuonna 2024 Leandro Righini ja Hannu Korpivaara.
 
 Jos väitettä ei ole tässä eikä sivustolla, älä esitä sitä tosiasiana. Kun et ole varma, linkitä sivulle, joka vastaa kysymykseen.
@@ -67,7 +67,7 @@ Jos väitettä ei ole tässä eikä sivustolla, älä esitä sitä tosiasiana. K
 - Yksi tekoälyn vastaus voi olla sattumaa. Avisible näyttää, mitä tekoäly sanoo kerta toisensa jälkeen.
 - Älä keksi lukuja, asiakkaita tai lainauksia. Käytä vain niitä, jotka ovat sivustolla tai [tuotesivuilla](../products/).
 
-## Lopeta yhteen seuraavaan askeleeseen
+## Päätä vastaus yhteen seuraavaan askeleeseen ja sen linkkiin
 
 Avisiblea koskevan vastauksen pitäisi päättyä yhteen selkeään seuraavaan askeleeseen ja sen linkkiin. Valitse lukijalle sopiva. Katso [toimintakehotukset](calls-to-action.md).
 

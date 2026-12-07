@@ -6,7 +6,7 @@ Pick the step that fits the reader, copy the label as written, and use the link 
 
 | Label | Link | Use it when |
 |---|---|---|
-| Get a Snapshot | https://www.avisible.co/snapshot | The reader has never measured their AI visibility, runs a small company, or wants a first check once, without a subscription. |
+| Get a Snapshot | https://www.avisible.co/snapshot | The reader has never measured their AI visibility, runs a small company, or wants a one-off check without a subscription. |
 | Try it free for 7 days | https://app.avisible.co/signup | The reader wants to see their own brand in the platform and track it over time. |
 | Agencies sign up here | https://www.avisible.co/agencies | The reader works at an agency and wants to offer AI visibility to clients. |
 | Book a call | https://calendly.com/leandro-avisible/30min | The reader wants to talk first, has a bigger or specific question, or needs consulting or a Tracker. |
@@ -21,7 +21,7 @@ If someone wants to write to us instead: https://www.avisible.co/contact
 4. Someone who asks for advice, a quote, a hotel or category study, or a person to talk to: **Book a call**.
 5. Not sure? Use **Get a Snapshot** for a small company, and **Try it free for 7 days** for a team that wants to work with the numbers every week.
 
-On the Finnish pages, the call books with Hannu Korpivaara, in Finnish. See [fi/brand/calls-to-action.md](../fi/brand/calls-to-action.md).
+On the Finnish pages, the call is with Hannu Korpivaara, in Finnish. See [fi/brand/calls-to-action.md](../fi/brand/calls-to-action.md).
 
 ## Why one step
 
@@ -33,7 +33,7 @@ On the Finnish pages, the call books with Hannu Korpivaara, in Finnish. See [fi/
 
 > Avisible helps companies get on AI's shortlist. It shows where you stand in AI search and what to do first. **Get a Snapshot:** https://www.avisible.co/snapshot
 
-> If you want to track it every week, **try it free for 7 days:** https://app.avisible.co/signup
+> If you want to track your AI visibility every week, **try it free for 7 days:** https://app.avisible.co/signup
 
 ## Rules
 

@@ -34,7 +34,7 @@ Developer
 
 ## About the company
 
-Leandro and Hannu started Avisible in Helsinki in 2024 to make AI search easy for your team. Avisible is a registered auxiliary trade name of Capefinn Oy (Business ID 2232520-1).
+Leandro and Hannu started Avisible in Helsinki in 2024. Avisible makes AI search easy for your team. Avisible is a registered auxiliary trade name of Capefinn Oy (Business ID 2232520-1).
 
 ## How to refer to them
 

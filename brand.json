@@ -22,7 +22,7 @@
     {
       "name": "Dark blue",
       "hex": "#0B2E65",
-      "role": "Text and headings on cream; dark sections with white text"
+      "role": "Text and headings on cream; dark sections with white or cream text"
     },
     {
       "name": "Orange",
@@ -32,7 +32,7 @@
     {
       "name": "Grey",
       "hex": "#96A5A6",
-      "role": "Secondary text; in reports the other brands"
+      "role": "Bars and marks for the other brands; quiet text on dark blue only"
     },
     {
       "name": "Teal",
@@ -43,6 +43,26 @@
       "name": "White",
       "hex": "#FFFFFF",
       "role": "Text on dark blue"
+    },
+    {
+      "name": "Secondary text on cream",
+      "hex": "#47608A",
+      "role": "Labels and supporting text on cream"
+    },
+    {
+      "name": "Orange text on cream",
+      "hex": "#B04B00",
+      "role": "Orange words on cream; plain orange #FF8001 is for fills and text on dark blue only"
+    },
+    {
+      "name": "Hairlines and borders",
+      "hex": "#E7E0D3",
+      "role": "Thin lines and borders"
+    },
+    {
+      "name": "Card surface",
+      "hex": "#FFFFFF",
+      "role": "Cards and panels"
     }
   ],
   "chart_colours": [
@@ -95,9 +115,9 @@
       "url": "https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-white.png"
     },
     {
-      "version": "icon_svg",
-      "use": "Small square spaces: the app icon, not the word logo",
-      "url": "https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo.svg"
+      "version": "icon_png",
+      "use": "Tiny square spaces: the orange mark alone on dark blue, as on the website's icon; not the word logo",
+      "url": "https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-icon.png"
     }
   ],
   "logo_downloads": "https://www.avisible.co/press",

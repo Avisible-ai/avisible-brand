@@ -34,7 +34,7 @@ Kehittäjä
 
 ## Yrityksestä
 
-Leandro ja Hannu perustivat Avisiblen Helsinkiin vuonna 2024, jotta tekoälyhaku olisi tiimillesi helppoa. Avisible on Capefinn Oy:n rekisteröity aputoiminimi (Y-tunnus 2232520-1).
+Leandro ja Hannu perustivat Avisiblen Helsinkiin vuonna 2024. Avisible tekee tekoälyhausta helppoa tiimillesi. Avisible on Capefinn Oy:n rekisteröity aputoiminimi (Y-tunnus 2232520-1).
 
 ## Miten heistä kerrotaan
 

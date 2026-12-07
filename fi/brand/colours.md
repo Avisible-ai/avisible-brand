@@ -7,7 +7,7 @@ Avisible näyttää kermanväriseltä ja tummansiniseltä, ja mukana on yksi ora
 | Väri | Hex | Rooli |
 |---|---|---|
 | Kerma | `#F9F3EB` | Sivu. Taustat ja vaaleat pinnat. Lämmin, ei kliininen. |
-| Tummansininen | `#0B2E65` | Teksti ja otsikot kermalla. Tummat osiot, kannet ja pääosiot, joissa on valkoinen teksti. |
+| Tummansininen | `#0B2E65` | Teksti ja otsikot kermanvärisellä taustalla. Tummat osiot, kannet ja hero-osiot, joissa teksti on valkoista tai kermanvärististä. |
 
 Useimmat sivut ovat kermanvärisiä ja tekstit tummansinisiä. Tummansiniset osiot luovat rytmin: vaalea osio, sitten tumma.
 
@@ -17,7 +17,7 @@ Useimmat sivut ovat kermanvärisiä ja tekstit tummansinisiä. Tummansiniset osi
 |---|---|---|
 | Oranssi | `#FF8001` | Korostus. Painikkeet, yksi tärkeä luku, yksi korostettu rivi. |
 
-Oranssi näyttää yhden asian kerrallaan. Jos oranssia on kaikkialla, se ei osoita enää mihinkään. Pidä sen osuus selvästi alle viidenneksessä sivun elementeistä. Painikkeet ovat oransseja ja pyöreitä, ja niissä on valkoinen teksti.
+Oranssi näyttää yhden asian kerrallaan. Jos oranssia on kaikkialla, se ei osoita enää mihinkään. Painikkeet ovat oransseja, niiden teksti on tummansinistä ja kulmat ovat pehmeästi pyöristetyt.
 
 Alustalla, Snapshoteissa ja asiakasraporteissa oranssi merkitsee brändiä, josta raportti kertoo, ja sitä, mikä on tärkeintä. Harmaa merkitsee muita.
 
@@ -25,9 +25,18 @@ Alustalla, Snapshoteissa ja asiakasraporteissa oranssi merkitsee brändiä, jost
 
 | Väri | Hex | Rooli |
 |---|---|---|
-| Harmaa | `#96A5A6` | Hiljainen työ: toissijaiset otsikot ja tukiteksti. Raporteissa muut brändit. |
+| Harmaa | `#96A5A6` | Palkit ja merkit muille brändeille sekä hiljainen teksti tummansinisellä. Ei tekstiksi kermanväriselle taustalle. |
 | Turkoosi | `#1EBC9D` | Vain verkkosivusto ja markkinointi: onnistuminen, myönteinen luku. Ei käytetä brändille, josta raportti kertoo, koska se on oranssi. |
 | Valkoinen | `#FFFFFF` | Teksti tummansinisellä. |
+
+## Teksti ja viivat
+
+| Väri | Hex | Rooli |
+|---|---|---|
+| Toissijainen teksti kermalla | `#47608A` | Nimiöt ja tukiteksti kermanvärisellä taustalla. |
+| Oranssi teksti kermalla | `#B04B00` | Oranssi teksti kermanvärisellä taustalla. Tavallinen oranssi `#FF8001` on vain täytöille ja tekstille tummansinisellä. |
+| Hiusviivat ja reunat | `#E7E0D3` | Ohuet viivat ja reunat. |
+| Korttien pinta | `#FFFFFF` | Kortit ja paneelit. |
 
 ## Kaavioiden värit
 
@@ -54,7 +63,7 @@ Kaaviot nojaavat tummansiniseen ja oranssiin. Kun kaavio tarvitsee lisää sarjo
 - Älä käytä oranssia suurilla taustapinnoilla tai monessa elementissä yhtä aikaa.
 - Älä lisää kortille oranssia hehkua tai korostusta.
 - Älä lisää väriraitaa pyöristetyn laatikon reunaan.
-- Älä lisää värejä, joita ei ole tällä sivulla.
+- Älä lisää värejä, joita ei ole tällä sivulla. Älä aseta tekstiä oranssilla, turkoosilla tai harmaalla kermanvärisellä taustalla.
 
 Näytä tila kuvakkeella, sanalla tai täytetyllä värillä. Lisää [ulkoasusta](design.md).
 
