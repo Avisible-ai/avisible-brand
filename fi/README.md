@@ -30,10 +30,10 @@ Englanninkielinen versio on arkiston juuressa: [README.md](../README.md).
 
 ### Faktat ja kysymykset
 
-- [Faktat](facts.md) ja [facts.json](../facts.json)
+- [Faktat](facts.md) ja [facts.json](../meta/facts.json)
 - [Kysymyksiä, joita ostajat kysyvät](faq.md)
-- [Muutosloki](../CHANGELOG.md) (englanniksi)
-- [llms.txt-luonnos](../llms-draft.txt) (englanniksi)
+- [Muutosloki](../meta/CHANGELOG.md) (englanniksi)
+- [llms.txt-luonnos](../meta/llms-draft.txt) (englanniksi)
 
 ## Käyttöoppaat
 

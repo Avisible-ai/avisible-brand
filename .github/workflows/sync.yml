@@ -3,7 +3,7 @@ name: Sync from the website and the app
 # Rebuilds site/, guides/ and the automatic lists from the live sources, checks
 # the result, and, if anything changed, opens a pull request and merges it.
 # The hand-written files (README intro, brand/, products/, method/, facts.*,
-# faq.md, CHANGELOG.md) are never touched: only the paths in add-paths below
+# faq.md, meta/) are never touched: only the paths in add-paths below
 # can enter the pull request.
 #
 # Secrets (Settings > Secrets and variables > Actions):
@@ -98,13 +98,13 @@ jobs:
         env:
           SITE_DIR: ${{ github.workspace }}/_src/avisible-ai-boost
           APP_DIR: ${{ github.workspace }}/_src/Avisible-new-dash
-        run: scripts/sync.sh
+        run: .github/scripts/sync.sh
 
       - name: Scan for secrets (gitleaks)
-        run: scripts/secret_scan.sh
+        run: .github/scripts/secret_scan.sh
 
       - name: Check (banned words and prices)
-        run: python3 scripts/check.py --site-dir "$GITHUB_WORKSPACE/_src/avisible-ai-boost"
+        run: python3 .github/scripts/check.py --site-dir "$GITHUB_WORKSPACE/_src/avisible-ai-boost"
         env:
           BANNED_WORDS: ${{ secrets.BANNED_WORDS }}
 
@@ -122,7 +122,7 @@ jobs:
           commit-message: "Sync from the website and the app"
           title: "Sync from the website and the app"
           body: |
-            Built by `scripts/sync.sh` from the website (main) and the app's help guides (main). `scripts/check.py` passed in the same run. Only generated paths are in this pull request.
+            Built by `.github/scripts/sync.sh` from the website (main) and the app's help guides (main). `.github/scripts/check.py` passed in the same run. Only generated paths are in this pull request.
 
       - name: Merge it
         if: steps.pr.outputs.pull-request-number != ''

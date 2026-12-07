@@ -244,9 +244,9 @@ def render(g, included_slugs, titles, lang="en"):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("src", nargs="?", help="folder with the guide JSON files; omit to fetch origin/main with gh")
-    ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "guides"),
+    ap.add_argument("--out", default=str(Path(__file__).resolve().parents[2] / "guides"),
                     help="output folder (default: guides/ in this repository)")
-    ap.add_argument("--fi-out", default=str(Path(__file__).resolve().parent.parent / "fi" / "guides"),
+    ap.add_argument("--fi-out", default=str(Path(__file__).resolve().parents[2] / "fi" / "guides"),
                     help="output folder for Finnish guides (default: fi/guides/ in this repository)")
     args = ap.parse_args()
 

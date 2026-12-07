@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 SITE = ROOT / "site"
 
 MAIN_ORDER = ["index", "pricing", "snapshot", "tracker", "agencies", "hotels", "services", "ai-visibility-services",
