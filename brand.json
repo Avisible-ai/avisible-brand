@@ -100,6 +100,11 @@
       "url": "https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-black-orange.png"
     },
     {
+      "version": "primary_svg",
+      "use": "Light and cream backgrounds; the primary logo as a vector, sharp at any size",
+      "url": "https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo.svg"
+    },
+    {
       "version": "dark_background",
       "use": "Dark blue and other dark backgrounds",
       "url": "https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-white-orange.png"

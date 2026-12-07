@@ -2,17 +2,18 @@
 
 The Avisible logo is an orange angled shape followed by the word "Avisible" in bold italic. Pick the version that fits the background, and use the file as it is. The files are free to use when you write about Avisible. You can also download them from the [press page](https://www.avisible.co/press).
 
-## The four files
+## The files
 
 | Version | Use it on | File |
 |---|---|---|
 | Primary: black word, orange mark | Light and cream backgrounds. This is the default. | [avisible-logo-black-orange.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-black-orange.png) |
+| Primary as a vector (SVG) | Light and cream backgrounds, when you need a sharp logo at any size. | [avisible-logo.svg](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo.svg) |
 | Dark backgrounds: white word, orange mark | Dark blue and other dark backgrounds, covers, hero sections. | [avisible-logo-white-orange.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-white-orange.png) |
 | Single colour, black | When you can only use one colour on a light background. | [avisible-logo-black.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-black.png) |
 | Single colour, white | When you can only use one colour on a dark background. | [avisible-logo-white.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-logo-white.png) |
 | Square icon: the orange mark alone on dark blue | Tiny square spaces, such as a favicon or app icon. It is not the word logo. | [avisible-icon.png](https://raw.githubusercontent.com/Avisible-ai/avisible-brand/main/brand/logos/avisible-icon.png) |
 
-The four PNG files are 779 by 145 pixels. Raw links are stable: they always point at the current file on the main branch.
+The four PNG word logos are 779 by 145 pixels. The SVG is the primary logo as a vector, so it stays sharp at any size. Raw links are stable: they always point at the current file on the main branch.
 
 ## Which one to use
 
