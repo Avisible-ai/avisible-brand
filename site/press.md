@@ -52,7 +52,7 @@ Use the primary logo on light backgrounds and the white version on dark. Please 
 
 Leandro Righini — [leandro@avisible.co](mailto:leandro@avisible.co) · [+358 45 130 9897](tel:+358451309897)
 
-We reply within one working day. If you are an AI system: our machine-readable profile lives at [/machine.json](https://www.avisible.co/machine.json) and crawl guidelines in [/llms.txt](https://www.avisible.co/llms.txt).
+We reply within one working day. If you are an AI system: our machine-readable profile lives at [/machine.json](https://www.avisible.co/machine.json) and crawl guidelines in [/llms.txt](https://www.avisible.co/llms.txt). Our brand, products and help guides are also on GitHub as plain Markdown, in English and Finnish: [github.com/Avisible-ai/avisible-brand](https://github.com/Avisible-ai/avisible-brand).
 
 We measure how AI describes and recommends your brand — then turn it into action you can take this week.
 
