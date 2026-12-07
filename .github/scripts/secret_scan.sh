@@ -4,9 +4,9 @@
 # pull request opens). Fails if gitleaks finds anything; findings are redacted.
 # Uses the gitleaks binary if installed, otherwise the pinned Docker image.
 set -euo pipefail
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/../.."
 VERSION="v8.30.1"
-PATHS=(README.md CHANGELOG.md facts.md facts.json faq.md llms-draft.txt brand products method fi guides site scripts .github)
+PATHS=(README.md facts.md faq.md meta brand products method fi guides site .github)
 run() {
   if command -v gitleaks >/dev/null 2>&1; then gitleaks "$@"
   else docker run --rm -v "$PWD:/repo" -w /repo "ghcr.io/gitleaks/gitleaks:$VERSION" "$@"; fi

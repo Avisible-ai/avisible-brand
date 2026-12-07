@@ -32,10 +32,10 @@ This repository holds our brand, promise and products as plain Markdown, so AI t
 
 ### Facts and questions
 
-- [Facts](facts.md) and [facts.json](facts.json)
+- [Facts](facts.md) and [facts.json](meta/facts.json)
 - [Questions buyers ask](faq.md)
-- [Changelog](CHANGELOG.md)
-- [Draft llms.txt section](llms-draft.txt)
+- [Changelog](meta/CHANGELOG.md)
+- [Draft llms.txt section](meta/llms-draft.txt)
 
 ## Website pages
 

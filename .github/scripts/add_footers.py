@@ -10,7 +10,7 @@ each page's `language:` line. Only site/ is touched.
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 SITE = ROOT / "site"
 START, END = "<!-- FOOTER:START -->", "<!-- FOOTER:END -->"
 SIGNUP = "https://app.avisible.co/signup"

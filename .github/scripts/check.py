@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks for this repository. Exits 1 when something is wrong.
 
-1. Banned words: nothing listed in scripts/banned.txt may appear in any
+1. Banned words: nothing listed in .github/scripts/banned.txt may appear in any
    Markdown, JSON or text file, hand-written or generated.
 2. Prices: the prices in facts.json and products/*.md must match the prices on
    the website's own pages (site/pricing.md, site/agencies.md, site/snapshot.md,
@@ -10,8 +10,8 @@
    src/lib/agency-plan.ts as well.
 
 Usage:
-    python3 scripts/check.py
-    python3 scripts/check.py --site-dir /path/to/avisible-ai-boost
+    python3 .github/scripts/check.py
+    python3 .github/scripts/check.py --site-dir /path/to/avisible-ai-boost
 
 Python 3, standard library only.
 """
@@ -21,7 +21,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 SCAN_SUFFIXES = {".md", ".json", ".txt"}
 SKIP_DIRS = {".git", ".github", "scripts", "node_modules", "_src"}
 
@@ -45,9 +45,9 @@ def files_to_scan():
 def load_banned():
     out = []
     # The list names suppliers, so it never lives in the repo: in GitHub it comes
-    # from the BANNED_WORDS secret; locally from scripts/banned.txt (gitignored).
+    # from the BANNED_WORDS secret; locally from .github/scripts/banned.txt (gitignored).
     import os
-    text = os.environ.get("BANNED_WORDS") or (ROOT / "scripts" / "banned.txt").read_text(encoding="utf-8")
+    text = os.environ.get("BANNED_WORDS") or (ROOT / ".github" / "scripts" / "banned.txt").read_text(encoding="utf-8")
     for n, line in enumerate(text.splitlines(), 1):
         line = line.strip()
         if not line or line.startswith("#"):
@@ -104,7 +104,7 @@ def site_prices():
     pricing, agencies, snapshot = (site / f"{n}.md" for n in ("pricing", "agencies", "snapshot"))
     for f in (pricing, agencies, snapshot):
         if not f.exists():
-            fail(f"prices: {f.relative_to(ROOT)} is missing; run scripts/sync.sh first")
+            fail(f"prices: {f.relative_to(ROOT)} is missing; run .github/scripts/sync.sh first")
             return None
     pm = pricing.read_text(encoding="utf-8")
     prices = {}
@@ -138,7 +138,7 @@ def check_prices(site_dir):
     prices = site_prices()
     if not prices:
         return
-    facts = json.loads((ROOT / "facts.json").read_text(encoding="utf-8"))
+    facts = json.loads((ROOT / "meta" / "facts.json").read_text(encoding="utf-8"))
 
     def want(label, have, truth):
         if truth is None:

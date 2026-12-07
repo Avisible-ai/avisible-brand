@@ -9,13 +9,13 @@ You need Python 3. The script uses only the standard library.
 From a folder of the guide JSON files:
 
 ```
-python3 scripts/build_guides.py /path/to/Avisible-new-dash/lib/help-guides/data
+python3 .github/scripts/build_guides.py /path/to/Avisible-new-dash/lib/help-guides/data
 ```
 
 Straight from GitHub (needs the `gh` command, signed in with access to `capefinn/Avisible-new-dash`; it reads the `main` branch):
 
 ```
-python3 scripts/build_guides.py
+python3 .github/scripts/build_guides.py
 ```
 
 The script clears `guides/*.md`, writes one file per guide and writes `guides/README.md`. It prints how many guides it included and which it left out, with the reason.
@@ -33,15 +33,15 @@ Pictures are skipped. A picture's caption stays as an italic line.
 
 1. Read `git diff guides/` for anything that shouldn't be public.
 2. If the list of guides changed, update the guide list in the root `README.md`.
-3. Add a line to `CHANGELOG.md`.
+3. Add a line to `meta/CHANGELOG.md`.
 
 ## The automatic sync
 
-`scripts/sync.sh` rebuilds everything that is generated, in one go: `site/` (the website's pages as Markdown, from `capefinn/avisible-ai-boost` main), `guides/` and `fi/guides/` (from the app's guide files), and the automatic lists (`site/README.md`, `guides/README.md` and the text between the `AUTO:START` and `AUTO:END` markers in the root `README.md`). `scripts/check.py` then fails if a banned word appears (the `BANNED_WORDS` repository secret, one word or pattern per line; locally `scripts/banned.txt`, which is never committed) or if the prices in `facts.json` and `products/*.md` differ from the website's pricing, agency and Snapshot pages.
+`.github/scripts/sync.sh` rebuilds everything that is generated, in one go: `site/` (the website's pages as Markdown, from `capefinn/avisible-ai-boost` main), `guides/` and `fi/guides/` (from the app's guide files), and the automatic lists (`site/README.md`, `guides/README.md` and the text between the `AUTO:START` and `AUTO:END` markers in the root `README.md`). `scripts/check.py` then fails if a banned word appears (the `BANNED_WORDS` repository secret, one word or pattern per line; locally `scripts/banned.txt`, which is never committed) or if the prices in `meta/facts.json` and `products/*.md` differ from the website's pricing, agency and Snapshot pages.
 
-The hand-written files are never written by the sync: the root `README.md` outside the markers, `brand/`, `products/`, `method/`, `facts.json`, `facts.md`, `faq.md`, `CHANGELOG.md`, `llms-draft.txt`.
+The hand-written files are never written by the sync: the root `README.md` outside the markers, `brand/`, `products/`, `method/`, `meta/facts.json`, `facts.md`, `faq.md`, `meta/CHANGELOG.md`, `llms-draft.txt`.
 
-Run it by hand: `scripts/sync.sh && python3 scripts/check.py`. Set `SITE_DIR` and `APP_DIR` to local checkouts to skip the downloads, and `SKIP_BUILD=1` if the website checkout is already built.
+Run it by hand: `scripts/sync.sh && python3 .github/scripts/check.py`. Set `SITE_DIR` and `APP_DIR` to local checkouts to skip the downloads, and `SKIP_BUILD=1` if the website checkout is already built.
 
 On GitHub, `.github/workflows/sync.yml` does this when the website's main branch changes (a `website-main-changed` event), every morning, and on request; it opens a pull request and merges it when the check has passed. It needs the secret `SOURCE_READ_TOKEN` (read-only access to the two source repositories). Finnish guides appear in `fi/guides/` only when the app's guide file carries a complete `fi` block.
 

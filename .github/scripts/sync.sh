@@ -7,17 +7,17 @@
 #   README.md   the text between the AUTO markers, and site/README.md, guides/README.md
 #
 # It never writes to the hand-written files: README intro, brand/, products/, method/,
-# facts.json, facts.md, faq.md, CHANGELOG.md, llms-draft.txt.
+# meta/ (facts.json, CHANGELOG.md, llms-draft.txt), facts.md, faq.md.
 #
 # Usage:
-#   scripts/sync.sh                      fetches both source repos itself (needs gh signed in, Node 20+, Python 3)
-#   SITE_DIR=/path/to/avisible-ai-boost APP_DIR=/path/to/Avisible-new-dash scripts/sync.sh
-#   SKIP_BUILD=1 scripts/sync.sh         the website checkout is already built (.next exists)
+#   .github/scripts/sync.sh                      fetches both source repos itself (needs gh signed in, Node 20+, Python 3)
+#   SITE_DIR=/path/to/avisible-ai-boost APP_DIR=/path/to/Avisible-new-dash .github/scripts/sync.sh
+#   SKIP_BUILD=1 .github/scripts/sync.sh         the website checkout is already built (.next exists)
 #
 # The app repo is only read.
 set -euo pipefail
 
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 cd "$HERE"
 WORK="${SYNC_WORK_DIR:-$HERE/_src}"      # _src/ is ignored by git
 mkdir -p "$WORK"
@@ -43,20 +43,20 @@ fi
 # The page-to-Markdown script lives in the website once its PR is merged; until then
 # (and as a fallback) the brand repo's own copy is put in the same place and run there.
 if [ ! -f "$SITE_DIR/scripts/build-markdown.mjs" ]; then
-  cp "$HERE/scripts/site-markdown.mjs" "$SITE_DIR/scripts/build-markdown.mjs"
+  cp "$HERE/.github/scripts/site-markdown.mjs" "$SITE_DIR/scripts/build-markdown.mjs"
 fi
 ( cd "$SITE_DIR" && node scripts/build-markdown.mjs --out "$HERE/site" --no-date )
 # Each page ends with a link to the same page on avisible.co and its next step.
-python3 scripts/add_footers.py
+python3 .github/scripts/add_footers.py
 
 # 3. The help guides ---------------------------------------------------------
 if [ -n "${APP_DIR:-}" ]; then
-  python3 scripts/build_guides.py "$APP_DIR/lib/help-guides/data"
+  python3 .github/scripts/build_guides.py "$APP_DIR/lib/help-guides/data"
 else
-  python3 scripts/build_guides.py          # reads capefinn/Avisible-new-dash main with gh api
+  python3 .github/scripts/build_guides.py          # reads capefinn/Avisible-new-dash main with gh api
 fi
 
 # 4. The automatic lists -----------------------------------------------------
-python3 scripts/update_lists.py
+python3 .github/scripts/update_lists.py
 
-echo "sync done. Next: python3 scripts/check.py"
+echo "sync done. Next: python3 .github/scripts/check.py"
