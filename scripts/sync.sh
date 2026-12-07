@@ -40,6 +40,11 @@ if [ "${SKIP_BUILD:-}" != "1" ] || [ ! -f "$SITE_DIR/.next/BUILD_ID" ]; then
     [ -d node_modules ] || npm ci --no-audit --no-fund
     npx next build )
 fi
+# The page-to-Markdown script lives in the website once its PR is merged; until then
+# (and as a fallback) the brand repo's own copy is put in the same place and run there.
+if [ ! -f "$SITE_DIR/scripts/build-markdown.mjs" ]; then
+  cp "$HERE/scripts/site-markdown.mjs" "$SITE_DIR/scripts/build-markdown.mjs"
+fi
 ( cd "$SITE_DIR" && node scripts/build-markdown.mjs --out "$HERE/site" --no-date )
 
 # 3. The help guides ---------------------------------------------------------
