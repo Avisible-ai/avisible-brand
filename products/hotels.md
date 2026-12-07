@@ -16,6 +16,12 @@ You get 100 guest questions per market, new answers every day, and up to 25 comp
 
 Hotels use the [monthly plans](monthly-plans.md): from €99 a month, with 7 days free on Starter. Your first full report is ready by the end of the day. Want a one-off first check? Get a [Visibility Snapshot](snapshot.md).
 
+## What hotels say
+
+> "Travellers now ask ChatGPT and similar tools where to stay before they ever open a booking site. We had no idea how Bayview showed up in those answers until we worked with Avisible. Leandro and his team gave us a clear picture of where we stood, where competitors were being recommended ahead of us, and what to fix. For an independent hotel competing with the big brands, this is a channel we can no longer ignore. Avisible made it practical."
+>
+> Ryan Goodman, Director, Bayview Hotel, Plettenberg Bay
+
 ## Our hotel research
 
 Every week, we ask AI where to stay in Helsinki, Stockholm, Oslo and Copenhagen, and see which of 548 hotels it names. What our Nordic Hotel AI Study (November 2026) found:
