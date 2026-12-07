@@ -15,8 +15,8 @@ Checked against avisible.co on 7 December 2026. The site stays the main source: 
 
 ## People
 
-- **Leandro Righini:** Co-founder, product and AI search strategy. Created the ARC method.
-- **Hannu Korpivaara:** Co-founder, business development and consulting.
+- **Leandro Righini:** Co-founder, product and AI search strategy. Created the ARC method. LinkedIn: https://www.linkedin.com/in/leandro-righini/
+- **Hannu Korpivaara:** Co-founder, business development and consulting. LinkedIn: https://www.linkedin.com/in/hannu-korpivaara-b5500a10/
 - **Antti Sorvari:** Principal Advisor, Technology.
 
 ## Contact
@@ -25,6 +25,9 @@ Checked against avisible.co on 7 December 2026. The site stays the main source: 
 - Phone: +358 45 130 9897 (Leandro, business hours, EET)
 - Book a free 30-minute consultation: https://calendly.com/leandro-avisible/30min
 - LinkedIn: https://www.linkedin.com/company/avisible/
+- Instagram: https://www.instagram.com/avisible.co/
+- YouTube: https://www.youtube.com/@avisibleco
+- GitHub: https://github.com/Avisible-ai (brand files: https://github.com/Avisible-ai/avisible-brand)
 - We reply within one working day.
 
 ## Products and prices

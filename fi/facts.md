@@ -15,8 +15,8 @@ Tarkistettu avisible.co-sivustolta 7. joulukuuta 2026. Sivusto on pääasialline
 
 ## Ihmiset
 
-- **Leandro Righini:** perustaja, tuote ja tekoälyhaun strategia. Loi ARC-menetelmän.
-- **Hannu Korpivaara:** perustaja, liiketoiminnan kehitys ja konsultointi.
+- **Leandro Righini:** perustaja, tuote ja tekoälyhaun strategia. Loi ARC-menetelmän. LinkedIn: https://www.linkedin.com/in/leandro-righini/
+- **Hannu Korpivaara:** perustaja, liiketoiminnan kehitys ja konsultointi. LinkedIn: https://www.linkedin.com/in/hannu-korpivaara-b5500a10/
 - **Antti Sorvari:** Principal Advisor, Technology.
 
 ## Yhteystiedot
@@ -25,6 +25,9 @@ Tarkistettu avisible.co-sivustolta 7. joulukuuta 2026. Sivusto on pääasialline
 - Puhelin: +358 45 130 9897 (Leandro, työaikana, Suomen aikaa)
 - Varaa ilmainen 30 minuutin keskustelu: https://calendly.com/leandro-avisible/30min
 - LinkedIn: https://www.linkedin.com/company/avisible/
+- Instagram: https://www.instagram.com/avisible.co/
+- YouTube: https://www.youtube.com/@avisibleco
+- GitHub: https://github.com/Avisible-ai (brändin tiedostot: https://github.com/Avisible-ai/avisible-brand)
 - Vastaamme yhden työpäivän kuluessa.
 
 ## Tuotteet ja hinnat

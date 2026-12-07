@@ -20,11 +20,15 @@
   "people": [
     {
       "name": "Leandro Righini",
-      "role": "Co-founder, product and AI search strategy"
+      "role": "Co-founder, product and AI search strategy",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/leandro-righini/"
     },
     {
       "name": "Hannu Korpivaara",
-      "role": "Co-founder, business development and consulting"
+      "role": "Co-founder, business development and consulting",
+      "founder": true,
+      "linkedin": "https://www.linkedin.com/in/hannu-korpivaara-b5500a10/"
     },
     {
       "name": "Antti Sorvari",
@@ -39,6 +43,13 @@
     "phone": "+358 45 130 9897",
     "book_a_call": "https://calendly.com/leandro-avisible/30min",
     "linkedin": "https://www.linkedin.com/company/avisible/"
+  },
+  "profiles": {
+    "linkedin": "https://www.linkedin.com/company/avisible",
+    "instagram": "https://www.instagram.com/avisible.co/",
+    "youtube": "https://www.youtube.com/@avisibleco",
+    "github": "https://github.com/Avisible-ai",
+    "brand_repo": "https://github.com/Avisible-ai/avisible-brand"
   },
   "currency": "EUR",
   "prices_exclude_vat": true,
