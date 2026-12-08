@@ -8,7 +8,7 @@ source: Plain-Markdown copy of the page at the canonical address. The page is th
 
 # Terms of Service — Avisible Subscription
 
-Effective date: 7 December 2026 · Version: 1.7
+Effective date: 7 December 2026 · Version: 1.8
 
 Buying a one-off Visibility Snapshot? [See the Snapshot terms.](https://www.avisible.co/terms)
 
@@ -121,7 +121,7 @@ These Terms apply to the Avisible subscription service (the "Service"). By creat
 
 7.1 You may use the Service only for your own business and only as these Terms allow. You must not:
 
-- (a) resell, sublicense or white-label access to the Service or to logins, present the Service as your own product, give the data, rankings or reports to others as a standalone product or service, or use them to build a competing product or dataset. A marketing agency may use the Service to track the brands of its own clients and may use the results in its work for those clients, as long as it does none of the things listed in this paragraph. Sections 9.9 and 9.10 allow more for Tracker Results and for agencies that use their own logo;
+- (a) resell or sublicense access to the Service or to logins, present the Service as your own product (except with the White label add-on, section 9.10), give the data, rankings or reports to others as a standalone product or service, or use them to build a competing product or dataset. A marketing agency may use the Service to track the brands of its own clients and may use the results in its work for those clients, as long as it does none of the things listed in this paragraph. Sections 9.9 and 9.10 allow more for Tracker Results and for agencies with the White label add-on;
 - (b) scrape, crawl, copy or extract data from the platform with automated tools, other than through the export and download functions and any connection that we provide;
 - (c) copy, reverse engineer or try to obtain the source code, the question sets we write, the scoring or the methods of the Service;
 - (d) add questions or other content that is unlawful, harmful, misleading or infringes the rights of others, or use the Service to harass anyone;
@@ -169,7 +169,7 @@ These Terms apply to the Avisible subscription service (the "Service"). By creat
 
 9.9 **Tracker results.** This section applies if you buy a Tracker. "Tracker Results" are the rankings, figures, charts and reports that we make for your Tracker. You may publish them under your own name. You may also use them in paid reports, services and talks of your own. These rights continue after the agreement ends. These rights do not cover the full answers of the AI assistants. You may not sell the data behind the Tracker Results as a dataset. You may not use the Tracker Results to build software that competes with the Service. You are responsible for what you publish and sell.
 
-9.10 **Your own logo.** The own-logo option is a paid add-on for agency accounts. You order it from us, and its price is shown when you order (section 5.1). This section applies if your agency account includes the own-logo option. You may then show the Service and the Reports to your clients with your own name, logo and colour, and include them in the services you sell to those clients. The text "Powered by Avisible" stays visible. A Report shared by link from the Service may show the Avisible logo. You must have the right to use the logo you add. You may not pass the rights in this section on to other agencies. You are responsible for what you tell your clients about the Service and for your agreements with them. These Terms give your clients no rights against us. If the option ends, for example because you cancel it or your subscription ends, the Service shows the Avisible logo again from the end of the period you have paid. Reports you downloaded while the option was on may keep your logo.
+9.10 **White label.** White label is a paid add-on for agency accounts. You order it from us, and its price is shown when you order (section 5.1). This section applies if your agency account includes White label. You may then show the Service and the Reports to your clients with your own name, logo and colour, and include them in the services you sell to those clients. The text "Powered by Avisible" stays visible. A Report shared by link from the Service may show the Avisible logo. You must have the right to use the logo you add. You may not pass the rights in this section on to other agencies. You are responsible for what you tell your clients about the Service and for your agreements with them. These Terms give your clients no rights against us. If White label ends, for example because you cancel it or your subscription ends, the Service shows the Avisible logo again from the end of the period you have paid. Reports you downloaded while White label was on may keep your logo.
 
 ## 10. Nature of the Results — Important Disclaimers
 
@@ -289,7 +289,7 @@ We measure how AI describes and recommends your brand — then turn it into acti
 
 Helsinki, Finland
 
-[LinkedIn](https://www.linkedin.com/company/avisible/) [Instagram](https://www.instagram.com/avisible.co/)
+[LinkedIn](https://www.linkedin.com/company/avisible/) [Instagram](https://www.instagram.com/avisible.co/) [YouTube](https://www.youtube.com/@avisibleco)
 
 Avisible, a registered trade name of Capefinn Oy.
 

@@ -50,7 +50,7 @@ When your content is live, press "Mark as done". The question moves to "Done". C
 
 ## 7. See your latest wins
 
-At the bottom of the page, "Latest wins" shows the questions where AI now names you more often. Each question has a line from "Earlier" to "Now". The label shows the change, for example "up from 20%". Press "See all your questions" to open the full list.
+At the bottom of the page, "Latest wins" shows the questions where AI now names you more often. Each question has a line from "Earlier" to "Now". The label shows the change, for example "up from 20%". Press "See all your questions" to open the full list. You'll find the same section at the bottom of your Dashboard.
 
 When there are no new wins, "Latest wins" says so and shows the questions where AI names you most often.
 

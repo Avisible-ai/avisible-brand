@@ -36,7 +36,7 @@ The block opens with "Buyers ask AI this question. Does AI name you?" "Named in 
 
 Press "Read the answers" at the top to read what AI said. Where the Action plan is on, you see "Add to must-wins" and "Add to Action plan" next to it. Viewers don't see them. A paused question has no such buttons.
 
-You can also press "Edit the wording" or "Pause this question".
+You can also press "Edit the question" or "Pause this question".
 
 ## Good to know
 
@@ -46,7 +46,7 @@ You can also press "Edit the wording" or "Pause this question".
 - "Earlier wording" shows the old wording, if you changed it.
 - The page shows the market, AI and period you pick in the menus at the top.
 - If the question is paused, you see a "Paused" tag and "Resume this question" instead of "Pause this question".
-- "Edit the wording": type the new words and press "Save" (or "Cancel"). You see "Saved. We'll ask AI the new wording from now on."
+- "Edit the question": type the new words and press "Save" (or "Cancel"). You see "Saved. We'll ask AI the new wording from now on."
 - If the question is no longer in your list, you see "This question is not in your list any more."
 - "Product cards for this question" and "Map cards for this question" appear only when AI shows them for it.
 

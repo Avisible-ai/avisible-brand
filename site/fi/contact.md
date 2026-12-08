@@ -40,7 +40,7 @@ Mittaamme, miten tekoäly kuvailee ja suosittelee brändiäsi — ja muutamme se
 
 Helsinki, Suomi
 
-[LinkedIn](https://www.linkedin.com/company/avisible/) [Instagram](https://www.instagram.com/avisible.co/)
+[LinkedIn](https://www.linkedin.com/company/avisible/) [Instagram](https://www.instagram.com/avisible.co/) [YouTube](https://www.youtube.com/@avisibleco)
 
 Avisible, a registered trade name of Capefinn Oy.
 

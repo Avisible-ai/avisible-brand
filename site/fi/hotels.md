@@ -78,6 +78,15 @@ Luvut ovat tutkimuksesta The Avisible Nordic Hotel AI Study, marraskuu 2026.
 
 Näet tilanteesi yhdellä sivulla, jonka koko tiimisi ymmärtää.
 
+Latest wins
+
+AI names you more often for these questions.
+
+Esimerkkibrändi
+
+1. **58%** up from 31% Mitkä yritykset tarjoavat huoneistohotelleja Helsingin alueella?
+2. **44%** up from 22% Mitkä ovat parhaat kohteet Helsingissä, jos etsii asuntomaista majoitusta?
+
 1. Pääse useammin tekoälyn vastauksiin. Näet, kuinka usein tekoäly nimeää hotellisi, millaisten matkojen kohdalla ja mitkä hotellit se nimeää sijastasi.
 2. Pidä huolta maineestasi. Näet, mitä tekoäly kehuu, mitä se moittii ja miten se vertaa sinua kilpailijoihisi.
 3. Saa varaukset suoraan itsellesi. Näet, linkittääkö tekoäly vastauksissaan omille sivuillesi vai varaussivustolle ja kertooko se tietosi oikein.

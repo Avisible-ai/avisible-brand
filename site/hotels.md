@@ -76,6 +76,15 @@ The figures come from the Avisible Nordic Hotel AI Study, November 2026.
 
 See how you're doing on one page your whole team understands.
 
+Latest wins
+
+AI names you more often for these questions.
+
+Example brand
+
+1. **58%** up from 31% Which companies offer apartment hotels in the Helsinki area?
+2. **44%** up from 22% What are the best places in Helsinki if you're looking for apartment-style accommodation?
+
 1. Get named more often. See how often AI names your hotel, for which trips, and which hotels it names instead.
 2. Protect your reputation. See what AI praises, what it criticises, and how it compares you with your competitors.
 3. Win the direct booking. See whether AI's answers link to your own site or to a booking site, and whether AI gets your facts right.

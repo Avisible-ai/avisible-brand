@@ -44,7 +44,7 @@ The competitors, websites, questions and answers behind your numbers.
 
 - [See which competitors AI names](see-which-competitors-ai-names.md): Who does AI recommend instead of me?
 - [See how big your share of voice is](see-how-big-your-share-of-voice-is.md): How much of the AI conversation is mine?
-- [Read what AI is saying about you](read-what-ai-is-saying-about-you.md): What does AI claim about us?
+- [Read the claims AI makes about you](read-what-ai-is-saying-about-you.md): What does AI claim about us?
 - [See which websites AI cites](see-which-websites-ai-cites.md): Which websites does AI cite?
 - [Check if AI can read your website](check-if-ai-can-read-your-website.md): Can AI read my site?
 - [See the questions we ask AI for you](see-the-questions-we-ask-ai-for-you.md): What questions do you ask?

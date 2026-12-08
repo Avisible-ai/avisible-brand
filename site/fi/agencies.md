@@ -38,6 +38,15 @@ Mitä saat
 
 ## Mitä toimistosi saa.
 
+Latest wins
+
+AI names you more often for these questions.
+
+Lumora · Esimerkkibrändi
+
+1. **58%** up from 31% Mitkä yritykset tarjoavat huoneistohotelleja Helsingin alueella?
+2. **44%** up from 22% Mitkä ovat parhaat kohteet Helsingissä, jos etsii asuntomaista majoitusta?
+
 - 01 Asiakasbrändit yhdessä paikassa Lisää jokainen asiakasbrändi kerran ja avaa se asiakasbrändien listalta. Jokaisella brändillä on omat ostajakysymyksensä ja omat raporttinsa. Koko tiimi voi kirjautua ilman käyttäjärajaa.
 - 02 Joka päivä seurannassa Jopa 100 ostajakysymystä brändiä kohti: me kirjoitamme ne, ja tiimisi voi muuttaa niitä. Näet joka päivä, kuinka usein tekoäly mainitsee kunkin asiakkaasi kilpailijoiden rinnalla.
 - 03 Raportit ja toimintasuunnitelma Jokainen asiakasbrändi saa saman kuin tavalliset pakettimme: tekoälyn lähteet, viikkoraportin (sovelluksessa ja PDF-tiedostona), viikoittaisen yhteenvedon sähköpostitse sekä toimintasuunnitelman, jossa on ensin tehtävät toimet ja sisältöbriefit.
@@ -170,7 +179,7 @@ Snapshot asiakasbrändille: 349 €, normaalisti 499 €.
 
 Hinnat eivät sisällä arvonlisäveroa.
 
-Lisäpalvelu
+White label
 
 ## Oma logosi sovellukseen ja raportteihin
 
@@ -182,7 +191,7 @@ Asiakkaasi ovat jo antaneet markkinointinsa sinun hoitoosi. Nyt myös heidän te
 
 ### Näin pääset alkuun
 
-Kerro meille, että haluat lisäpalvelun. Otamme sen käyttöön tililläsi, ja sinä lisäät logosi ja värisi asetuksissa (Settings). Asiakkaasi näkevät logosi, kun he kirjautuvat seuraavan kerran.
+Kerro meille, että haluat white labelin. Otamme sen käyttöön tililläsi, ja sinä lisäät logosi ja värisi asetuksissa (Settings). Asiakkaasi näkevät logosi, kun he kirjautuvat seuraavan kerran.
 
 - **Logosi sovelluksessa.** Asiakkaasi näkevät logosi heti kirjautuessaan. Alareunassa on pieni ”Powered by Avisible” -rivi.
 - **Oma ilme.** Valitse selkeä mustavalkoinen ilme tai lisää oma brändivärisi.
@@ -191,7 +200,7 @@ Kerro meille, että haluat lisäpalvelun. Otamme sen käyttöön tililläsi, ja 
 
 200 € kuukaudessa toimistopakettisi lisäksi.
 
-Kysy lisäpalvelusta
+Kysy white labelista
 
 Hinnat eivät sisällä arvonlisäveroa.
 
@@ -223,7 +232,7 @@ Jokainen Avisibleen lisäämäsi asiakasbrändi saa ensimmäisen täyden raporti
 
 ### Voimmeko antaa Avisible-raportin asiakkaallemme?
 
-Kyllä. Visibility Snapshotin, jonka tilaat asiakasbrändille, saa antaa asiakkaalle, jolle se on tehty, osana työtäsi tälle asiakkaalle (ks. [käyttöehdot](https://www.avisible.co/terms)). Päivittäisestä seurannasta voit ladata minkä tahansa asiakasbrändin koko raportin PDF-tiedostona ja käyttää tuloksia työssäsi tälle asiakkaalle, mutta ei erillisenä tuotteena (ks. [tilausehdot](https://www.avisible.co/subscription-terms)). Molemmissa raporteissa on Avisiblen nimi. Jos tililläsi on oman logon lisäpalvelu, sovelluksesta ladatuissa raporteissa on sinun logosi.
+Kyllä. Visibility Snapshotin, jonka tilaat asiakasbrändille, saa antaa asiakkaalle, jolle se on tehty, osana työtäsi tälle asiakkaalle (ks. [käyttöehdot](https://www.avisible.co/terms)). Päivittäisestä seurannasta voit ladata minkä tahansa asiakasbrändin koko raportin PDF-tiedostona ja käyttää tuloksia työssäsi tälle asiakkaalle, mutta ei erillisenä tuotteena (ks. [tilausehdot](https://www.avisible.co/subscription-terms)). Molemmissa raporteissa on Avisiblen nimi. Jos tililläsi on white label, sovelluksesta ladatuissa raporteissa on sinun logosi.
 
 ### Miten toimisto pääsee alkuun Avisiblen kanssa?
 

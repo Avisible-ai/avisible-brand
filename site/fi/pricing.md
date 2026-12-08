@@ -14,7 +14,7 @@ Kolme pakettia, yksi menetelmä. Jokainen paketti seuraa, mitä tekoäly kertoo 
 
 [Aloita ilmainen kokeilu](https://app.avisible.co/signup) 7 päivää ilmaiseksi Starter-paketissa
 
-### Starter
+## Starter
 
 **99 €** kuukaudessa
 
@@ -26,7 +26,7 @@ Kolme pakettia, yksi menetelmä. Jokainen paketti seuraa, mitä tekoäly kertoo 
 
 Aloita ilmainen kokeilu
 
-### Growth
+## Growth
 
 **249 €** kuukaudessa
 
@@ -36,7 +36,7 @@ Aloita ilmainen kokeilu
 
 Valitse Growth
 
-### Pro
+## Pro
 
 **499 €** kuukaudessa
 
@@ -48,7 +48,7 @@ Valitse Pro
 
 Jokainen markkina mitataan kokonaan: 100 kysymystä, jotka on laadittu paikallisille ostajillesi.
 
-### Visibility Snapshot · 499 €, kerran
+## Visibility Snapshot · 499 €, kerran
 
 Haluatko kokeilla ennen kuukausitilausta? Yksi brändi, yksi markkina ja valmis raportti jaettavaksi 3 työpäivässä.
 
@@ -75,6 +75,28 @@ Tilaa Snapshot
 Hinnat eivät sisällä arvonlisäveroa.
 
 Markkina on maa ja kieli.
+
+Hinnat
+
+## Toimistopaketit ja hinnat.
+
+Jokaisessa paketissa jokaista asiakasbrändiä seurataan joka päivä, ja jokainen saa viikkoraportin ja toimintasuunnitelman. Jokaisessa paketissa rajattomasti käyttäjiä.
+
+- Agency 1 2 asiakasbrändiä **199 €** kuukaudessa
+- Agency 2 5 asiakasbrändiä **449 €** kuukaudessa
+- Agency 3 12 asiakasbrändiä **899 €** kuukaudessa
+
+Jokainen uusi brändi saa ensimmäisen täyden raportin samana päivänä.
+
+Snapshot asiakasbrändille: 349 €, normaalisti 499 €.
+
+Hinnat eivät sisällä arvonlisäveroa.
+
+Toimistoille: kaikki asiakasbrändit joka päivä seurannassa, yhdellä toimistotilillä.
+
+White label toimistoille: oma logosi sovellukseen ja raportteihin, 200 € kuukaudessa toimistopaketin lisäksi.
+
+Katso toimistopaketit
 
 ## Kysymyksiä
 
@@ -103,12 +125,6 @@ Starter-paketissa on 7 ilmaista päivää, ja voit peruuttaa milloin tahansa.
 Voinko maksaa laskulla?
 
 Maksat kortilla Stripen kautta. Jos yrityksesi on suomalainen tai EU-alueen yritys ja tarvitset laskun, pyydä sitä meiltä.
-
-Toimistoille: kaikki asiakasbrändit joka päivä seurannassa, yhdellä toimistotilillä.
-
-Lisäpalvelu toimistoille: oma logosi sovellukseen ja raportteihin, 200 € kuukaudessa toimistopaketin lisäksi.
-
-Katso toimistopaketit
 
 ## Tiedä, missä olet,  ja mitä tehdä ensin.
 
