@@ -38,6 +38,15 @@ What you get
 
 ## What your agency gets.
 
+Latest wins
+
+AI names you more often for these questions.
+
+Lumora · Example brand
+
+1. **58%** up from 31% Which companies offer apartment hotels in the Helsinki area?
+2. **44%** up from 22% What are the best places in Helsinki if you're looking for apartment-style accommodation?
+
 - 01 All client brands in one place Add each client brand once and open it from your Client brands list. Each brand has its own buyer questions and its own reports. Your whole team can log in, with no limit on logins.
 - 02 Every brand, tracked every day We write the buyer questions for each brand, and your team can change them. Every day, you see how often AI names each client, next to its competitors.
 - 03 Weekly report and action plan Every client brand gets what our regular plans include: the sources AI cites, a weekly report (in the app and as PDF), a weekly summary e-mail, and an action plan that says what to do first, with content briefs.
@@ -170,7 +179,7 @@ Snapshot for a client brand: €349, normally €499.
 
 Prices exclude VAT.
 
-Add-on
+White label
 
 ## Your logo in the app and on your reports
 
@@ -182,7 +191,7 @@ Your clients already trust you with their marketing. Now their AI search reports
 
 ### How to start
 
-Tell us you’d like it. We switch it on for your account, and you add your logo and colour in Settings. Your clients see it the next time they sign in.
+Tell us you’d like white label. We switch it on for your account, and you add your logo and colour in Settings. Your clients see it the next time they sign in.
 
 - **Your logo in the app.** Your clients see your logo when they sign in. A small “Powered by Avisible” line sits at the bottom.
 - **Your look.** Pick a clean black-and-white look, or add your own brand colour.
@@ -191,7 +200,7 @@ Tell us you’d like it. We switch it on for your account, and you add your logo
 
 €200 a month on top of your agency plan.
 
-Ask about the add-on
+Ask about white label
 
 Prices exclude VAT.
 
@@ -223,7 +232,7 @@ Every client brand you add to Avisible gets a first full report the same day. It
 
 ### Can we give an Avisible report to our client?
 
-Yes. A Visibility Snapshot you order for a client brand may be given to the client it was made for, as part of your work for that client (see the [Terms](https://www.avisible.co/terms)). From the daily tracking, you can download any client brand's full report as a PDF and use the results in your work for that client, not as a product of its own (see the [subscription terms](https://www.avisible.co/subscription-terms)). Both reports carry the Avisible name. With the logo add-on, the reports downloaded from the app carry your logo.
+Yes. A Visibility Snapshot you order for a client brand may be given to the client it was made for, as part of your work for that client (see the [Terms](https://www.avisible.co/terms)). From the daily tracking, you can download any client brand's full report as a PDF and use the results in your work for that client, not as a product of its own (see the [subscription terms](https://www.avisible.co/subscription-terms)). Both reports carry the Avisible name. With white label, the reports downloaded from the app carry your logo.
 
 ### How does an agency start with Avisible?
 

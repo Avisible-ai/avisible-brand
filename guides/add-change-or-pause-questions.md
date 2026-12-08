@@ -37,7 +37,7 @@ Press "Pause" to stop asking a question. Its tag changes to "Paused". Press "Res
 - "Save" stays grey until you change the words. After you press "Save", we ask AI the new wording. There's nothing else to confirm.
 - A question tagged "Protected" stays Protected when you change its words.
 - You can't add a paused question to your must-win questions or your Action plan.
-- You can also change or pause a question on its own page, with "Edit the wording" and "Pause this question".
+- You can also change or pause a question on its own page, with "Edit the question" and "Pause this question".
 - If you see "You already have this question.", change the words a little.
 - If you see "Questions can be changed once we switch editing on for your account. Contact us and we will do it.", write to us.
 - If you see "A new set of questions is already waiting to start.", make your changes after it has started. If you see "That was a lot of changes at once.", wait a few minutes.

@@ -14,7 +14,7 @@ Three plans to choose from. Every plan shows what AI tells your buyers and what 
 
 [Start free trial](https://app.avisible.co/signup) 7 days free on Starter
 
-### Starter
+## Starter
 
 **€99** a month
 
@@ -26,7 +26,7 @@ Three plans to choose from. Every plan shows what AI tells your buyers and what 
 
 Start free trial
 
-### Growth
+## Growth
 
 **€249** a month
 
@@ -36,7 +36,7 @@ Start free trial
 
 Get Growth
 
-### Pro
+## Pro
 
 **€499** a month
 
@@ -48,7 +48,7 @@ Get Pro
 
 Each market gets its own questions, written for the buyers there in their language.
 
-### Visibility Snapshot · €499, once
+## Visibility Snapshot · €499, once
 
 Want a first check before a plan? One brand, one market, a shareable report in 3 working days.
 
@@ -75,6 +75,28 @@ Get the Snapshot
 Prices exclude VAT.
 
 A market is a country and a language.
+
+Prices
+
+## Agency plans and prices.
+
+Every plan tracks each client brand every day, with a weekly report and action plan. Unlimited team logins on every plan.
+
+- Agency 1 2 client brands **€199** a month
+- Agency 2 5 client brands **€449** a month
+- Agency 3 12 client brands **€899** a month
+
+Each new brand gets a first full report the same day.
+
+Snapshot for a client brand: €349, normally €499.
+
+Prices exclude VAT.
+
+For agencies: every client brand, tracked every day, from one agency account.
+
+White label for agencies: your logo in the app and on your reports, €200 a month on top of your agency plan.
+
+See agency plans
 
 ## Questions
 
@@ -103,12 +125,6 @@ Starter comes with 7 free days, and you can cancel any time.
 Can I pay by invoice?
 
 You pay by card through Stripe. If you're a Finnish or EU business and need an invoice, ask us.
-
-For agencies: every client brand, tracked every day, from one agency account.
-
-Add-on for agencies: your logo in the app and on your reports, €200 a month on top of your agency plan.
-
-See agency plans
 
 ## Know where you stand,  and what to do first.
 

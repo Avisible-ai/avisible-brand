@@ -32,7 +32,7 @@ If you have picked must-win questions, the box shows them. If you have picked no
 
 No actions yet? The box says "You have no must-win actions right now." or "Your Action plan isn't ready yet."
 
-*Picture: The rank list next to "Must-win actions".*
+*Picture: "Must-win actions" sits under the rank list.*
 *Short clip: Pressing a must-win row opens its question in the Action plan.*
 
 ## 4. Find your weak topics
@@ -55,9 +55,11 @@ A small arrow beside a number shows if it went up or down. Point at it to see th
 
 ## 6. Go deeper
 
-"What this tells you" sums up what the numbers mean. "See what AI says about you" opens the What AI is saying page.
+"What this tells you" sums up what the numbers mean. The button "See the claims AI makes about you" opens the Claims AI makes page.
 
-"Explore the data" at the bottom has five links: Competitors, What AI is saying, Sources AI cites, Questions and Answers.
+"Explore the data" has five links: Competitors, Claims AI makes, Sources AI cites, Questions and Answers.
+
+"Latest wins" is at the bottom of the page. It shows the questions where AI now names you more often. In the chart, each question has a line from "Earlier" to "Now". Press a question to open its page. You'll find the same section at the bottom of your Action plan.
 
 ## Good to know
 

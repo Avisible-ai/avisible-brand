@@ -67,7 +67,7 @@ Take a concern, find the page on your site that answers it, and make that answer
 ## Related guides
 
 - [Understand your three numbers](understand-your-three-numbers.md)
-- [Read what AI is saying about you](read-what-ai-is-saying-about-you.md)
+- [Read the claims AI makes about you](read-what-ai-is-saying-about-you.md)
 - [Read the AI answers behind any number](read-the-ai-answers-behind-any-number.md)
 
 [All guides](README.md)

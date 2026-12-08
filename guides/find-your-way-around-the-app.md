@@ -17,7 +17,7 @@ Your report: Dashboard, Action plan and Reports.
 
 By stage: Awareness, Reputation and Conversion.
 
-Explore the data: Competitors, Share of voice, What AI is saying, Sources AI cites, Questions, Answers and AI ads. If you see "Can AI read your site?", it comes after Sources AI cites.
+Explore the data: Competitors, Share of voice, Claims AI makes, Sources AI cites, Questions, Answers and AI ads. If you see "Can AI read your site?", it comes after Sources AI cites.
 
 Workspace: Brand, Team, Billing, Agents and Help.
 

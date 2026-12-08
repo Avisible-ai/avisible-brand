@@ -36,6 +36,8 @@ Already have one? The button says "Change photo". Press "Remove photo" to take a
 
 "Your brands" lists every brand you can open and your role in each. "Open now" marks the brand you have open.
 
+Brands that are not running are at the bottom, in grey, under "Not running". A word on each one says why: Switched off, Ended, Test or Not set up. You can still open them.
+
 ## 6. Sign out
 
 Press "Sign out" at the top right of the page.

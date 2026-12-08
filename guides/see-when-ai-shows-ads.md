@@ -38,6 +38,7 @@ Press "See the answer" to read the whole answer the ad came from.
 - Each list shows the first rows. Press "Show more" to see the rest.
 - Accounts that can run an ad see three cards in place of "Your own AI ads": "Your ads", "Budget" and "Ads on your questions". To start an ad, pick a question on your Action plan and choose "Run an ad on this question". Other accounts see a card "Your own AI ads" marked "Coming soon".
 - If the page says "AI ads could not be loaded. Refresh the page to try again.", reload it. If it says "Your figures are paused while we do some maintenance.", come back later.
+- After you approve an ad, you place it yourself in your own ads account. Press "See your ads" and open the ad under "Ready to place". Press the button that opens the ads page, then copy your ad and paste it in. You set the budget there. We can't place the ad for you, and the app doesn't show when it goes live.
 
 ## Now you know how to see when AI shows ads
 

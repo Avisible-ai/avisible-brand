@@ -1,14 +1,14 @@
-# Read what AI is saying about you
+# Read the claims AI makes about you
 
 *The question this guide answers: What does AI claim about us?*
 
 Many buyers hear what AI says about you before they visit your site. This page shows what AI praises, what concerns it raises, and which facts don't match your website.
 
-- **Where to find it:** In the menu, open Explore the data, then What AI is saying.
+- **Where to find it:** In the menu, open Explore the data, then Claims AI makes.
 - **Who can do this:** Everyone in your workspace.
-- **Open it:** [What AI is saying](https://app.avisible.co/app/claims) (sign-in needed)
+- **Open it:** [Claims AI makes](https://app.avisible.co/app/claims) (sign-in needed)
 
-*Picture: The What AI is saying page for Lumora: the top block, then "What AI praises" next to "Concerns AI raises".*
+*Picture: The Claims AI makes page for Lumora, with "What AI praises" and "Concerns AI raises" side by side.*
 
 ## 1. Read the top block
 

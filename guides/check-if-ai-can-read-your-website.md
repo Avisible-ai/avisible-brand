@@ -33,6 +33,10 @@ The row under the answer shows each AI with a short status, such as "Can read yo
 
 Press "See the pages we checked" to open the list of pages your results are based on.
 
+## 6. Check your site again
+
+Fixed something? Press "Check my site again" at the bottom of the page. We read your site again and show your new results. "Checked just now." appears beside the button. It's free. Only owners and admins see the button.
+
 ## Good to know
 
 - The Market, AI and Period menus don't change this page. It's about your website, not AI's answers.
@@ -41,17 +45,18 @@ Press "See the pages we checked" to open the list of pages your results are base
 - Some tasks suggest you ask your developer for help. The task says why.
 - If you see "We can't tell yet.", we could not read your robots.txt file this time. We try again and show the answer here.
 - When nothing needs fixing but you could let AI learn from your pages, the list is called "Your choice".
+- You can check your site again a few times a day. If you've used your checks, the line beside the button says when you can check again. If a new check can't read your site, you keep your last results.
 
 ## Make sure AI can reach your pages
 
 This is the only page in Avisible that checks if AI can read your site.
 
-Start with the first task under "What to fix". Then come back and check the answer again.
+Start with the first task under "What to fix". Then press "Check my site again" to see your new answer.
 
 ## Related guides
 
 - [See which websites AI cites](see-which-websites-ai-cites.md)
-- [Read what AI is saying about you](read-what-ai-is-saying-about-you.md)
+- [Read the claims AI makes about you](read-what-ai-is-saying-about-you.md)
 - [Learn how Avisible counts who AI names](what-avisible-measures.md)
 
 [All guides](README.md)

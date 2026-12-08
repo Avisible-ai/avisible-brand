@@ -179,7 +179,7 @@ We measure how AI describes and recommends your brand — then turn it into acti
 
 Helsinki, Finland
 
-[LinkedIn](https://www.linkedin.com/company/avisible/) [Instagram](https://www.instagram.com/avisible.co/)
+[LinkedIn](https://www.linkedin.com/company/avisible/) [Instagram](https://www.instagram.com/avisible.co/) [YouTube](https://www.youtube.com/@avisibleco)
 
 Avisible, a registered trade name of Capefinn Oy.
 

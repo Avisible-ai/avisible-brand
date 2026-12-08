@@ -81,6 +81,15 @@ What you get
 
 ## Everything you need to get named by AI.
 
+Latest wins
+
+AI names you more often for these questions.
+
+Example brand
+
+1. **58%** up from 31% Which companies offer apartment hotels in the Helsinki area?
+2. **44%** up from 22% What are the best places in Helsinki if you're looking for apartment-style accommodation?
+
 01
 
 ### Where you stand.

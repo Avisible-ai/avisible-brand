@@ -81,6 +81,15 @@ Mitä saat
 
 ## Kaikki, mitä tarvitset, jotta tekoäly nimeää sinut.
 
+Latest wins
+
+AI names you more often for these questions.
+
+Esimerkkibrändi
+
+1. **58%** up from 31% Mitkä yritykset tarjoavat huoneistohotelleja Helsingin alueella?
+2. **44%** up from 22% Mitkä ovat parhaat kohteet Helsingissä, jos etsii asuntomaista majoitusta?
+
 01
 
 ### Missä olet.
